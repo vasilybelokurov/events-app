@@ -142,6 +142,15 @@
    "prompt_version": 6,
    "title": "Moving Objects: stories from behind the scenes at the museum"
   },
+  "0343f423055f41be": {
+   "at": "2026-11-28T15:32:26+00:00",
+   "labels": [
+    "Politics & public service"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Trigger points: inequality and political polarisation in contemporary society"
+  },
   "035f8792e2434e2b": {
    "at": "2026-09-22T09:51:26+00:00",
    "labels": [
