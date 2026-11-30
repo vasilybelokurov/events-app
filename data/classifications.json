@@ -2441,6 +2441,15 @@
    "prompt_version": 6,
    "title": "Careers Fair"
   },
+  "5fef8f3f2088cf85": {
+   "at": "2026-11-30T19:12:29+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Creative Workshop for Blind and Partially Sighted Visitors: Protection in Nature: Scales and Shells"
+  },
   "6056b3f47dde6cf9": {
    "at": "2026-10-22T11:57:38+00:00",
    "labels": [
@@ -2485,6 +2494,16 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Upstart Festival at V&A Dundee"
+  },
+  "621f9fdedf37904f": {
+   "at": "2026-11-30T19:12:24+00:00",
+   "labels": [
+    "Environment & climate",
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Extinction and human behaviour: past, present and future"
   },
   "626eb098b67797af": {
    "at": "2026-09-22T09:54:37+00:00",
@@ -6267,6 +6286,13 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Bridging Binaries LGBTQ+ Tour"
+  },
+  "f7a4d23e52e8b99e": {
+   "at": "2026-11-30T19:12:32+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "'Tenderness and Rage' Workshops for Schools"
   },
   "f7edb733a0043324": {
    "at": "2026-09-22T09:55:07+00:00",
