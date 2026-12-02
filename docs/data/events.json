@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T19:07:58.655817+00:00",
+ "generated_at": "2026-12-02T02:22:28.721109+00:00",
  "timezone": "Europe/London",
  "stale_after_hours": 48,
  "verify_after_days": 90,
- "event_count": 235,
+ "event_count": 281,
  "oldest_source_success": "2026-09-22T12:58:59.863293+00:00",
  "sources": [
   {
@@ -16,15 +16,15 @@
    "docs": "https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module",
    "terms": "https://www.rigb.org/terms-and-conditions",
    "adapter_verified_on": "2026-09-21",
-   "count": 5,
-   "candidate_count": 5,
-   "last_good_count": 5,
+   "count": 32,
+   "candidate_count": 32,
+   "last_good_count": 32,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": true,
-   "fetched": 5
+   "fetched": 32
   },
   {
    "key": "cam_museums",
@@ -41,8 +41,8 @@
    "last_good_count": 52,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "detail_enabled": true,
    "detail_attempted": 52,
@@ -66,8 +66,8 @@
    "last_good_count": 8,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "fetched": 8
   },
@@ -86,8 +86,8 @@
    "last_good_count": 0,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 0
@@ -107,8 +107,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -127,8 +127,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -147,8 +147,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -167,8 +167,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -187,8 +187,8 @@
    "last_good_count": 3,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 3
@@ -208,8 +208,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -228,8 +228,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -248,7 +248,7 @@
    "last_good_count": 1,
    "status": "unconfirmed",
    "error": "the page no longer mentions 'utreach'",
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
    "last_success": "2026-09-22T12:58:59.863293+00:00",
    "pagination_complete": null,
    "fetched": 1
@@ -263,15 +263,15 @@
    "docs": "https://talks.cam.ac.uk/document/syndicating_talks/",
    "terms": "https://talks.cam.ac.uk/document/privacy_and_publicity/",
    "adapter_verified_on": "2026-09-22",
-   "count": 14,
-   "candidate_count": 14,
-   "last_good_count": 14,
+   "count": 13,
+   "candidate_count": 13,
+   "last_good_count": 13,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
-   "fetched": 14
+   "fetched": 13
   },
   {
    "key": "talks_cam_csar",
@@ -283,15 +283,16 @@
    "docs": "https://talks.cam.ac.uk/document/syndicating_talks/",
    "terms": "https://talks.cam.ac.uk/document/privacy_and_publicity/",
    "adapter_verified_on": "2026-09-22",
-   "count": 1,
-   "candidate_count": 1,
+   "count": 0,
+   "candidate_count": 0,
    "last_good_count": 1,
-   "status": "ok",
+   "status": "empty",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
    "last_success": "2026-11-30T19:07:58.655817+00:00",
    "pagination_complete": null,
-   "fetched": 1
+   "fetched": 0,
+   "carried_over": 0
   },
   {
    "key": "wellcome",
@@ -303,13 +304,13 @@
    "docs": "https://developers.wellcomecollection.org/",
    "terms": "https://wellcomecollection.org/pages/Wuw19yIAAK1Z3Smm",
    "adapter_verified_on": "2026-09-22",
-   "count": 12,
-   "candidate_count": 12,
-   "last_good_count": 12,
+   "count": 11,
+   "candidate_count": 11,
+   "last_good_count": 11,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "fetched": 100
   },
@@ -328,8 +329,8 @@
    "last_good_count": 13,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 13
@@ -349,8 +350,8 @@
    "last_good_count": 10,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 10
@@ -370,8 +371,8 @@
    "last_good_count": 12,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 12
@@ -386,16 +387,16 @@
    "docs": "no published interface; CSS selectors below, recorded 2026-09-22",
    "terms": "https://www.bl.uk/terms",
    "adapter_verified_on": "2026-09-22",
-   "count": 43,
-   "candidate_count": 43,
-   "last_good_count": 43,
+   "count": 62,
+   "candidate_count": 62,
+   "last_good_count": 62,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": true,
    "detail_enabled": false,
-   "fetched": 43
+   "fetched": 63
   },
   {
    "key": "photographers_gallery",
@@ -407,15 +408,15 @@
    "docs": "https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module",
    "terms": "https://thephotographersgallery.org.uk/terms-use",
    "adapter_verified_on": "2026-10-22",
-   "count": 20,
-   "candidate_count": 20,
-   "last_good_count": 20,
+   "count": 22,
+   "candidate_count": 22,
+   "last_good_count": 22,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": true,
-   "fetched": 20
+   "fetched": 22
   },
   {
    "key": "tate",
@@ -432,8 +433,8 @@
    "last_good_count": 34,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": true,
    "detail_enabled": false,
    "fetched": 34
@@ -453,8 +454,8 @@
    "last_good_count": 4,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 4
@@ -474,7 +475,7 @@
    "last_good_count": 1,
    "status": "empty",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
    "last_success": "2026-11-28T15:29:36.766228+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
@@ -496,8 +497,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 1
@@ -513,14 +514,15 @@
    "terms": "https://www.estorickcollection.com/addres-and-legal-information",
    "adapter_verified_on": "2026-10-22",
    "count": 2,
-   "candidate_count": null,
+   "candidate_count": 2,
    "last_good_count": 2,
-   "status": "fetch_error",
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.estorickcollection.com', port=443): Read timed out. (read timeout=30)",
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
-   "last_success": "2026-11-29T15:30:50.216135+00:00",
+   "status": "ok",
+   "error": null,
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
+   "last_success": "2026-12-02T02:22:28.721109+00:00",
    "pagination_complete": null,
-   "carried_over": 2
+   "detail_enabled": false,
+   "fetched": 2
   },
   {
    "key": "british_museum",
@@ -537,7 +539,7 @@
    "last_good_count": 4,
    "status": "fetch_error",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.britishmuseum.org/exhibitions-events",
-   "last_attempt": "2026-11-30T19:07:58.655817+00:00",
+   "last_attempt": "2026-12-02T02:22:28.721109+00:00",
    "last_success": "2026-10-22T08:15:58.689549+00:00",
    "pagination_complete": null,
    "carried_over": 3
@@ -583,7 +585,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-d60a6d765e30",
@@ -608,7 +610,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-be31a5eb4695",
@@ -649,7 +651,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-ae87aafd3d1c",
@@ -685,7 +687,7 @@
     "Creative production",
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-243e4c2acd46",
@@ -720,7 +722,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-3d61396d8aa5",
@@ -756,7 +758,7 @@
     "Design, making & architecture",
     "Teaching & outreach"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-e283b45eec4d",
@@ -778,7 +780,7 @@
    "topics": [
     "Display"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-f2604398414d",
@@ -813,7 +815,7 @@
     "Fieldwork & outdoors",
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "royal_society-195165a32fe2",
@@ -845,7 +847,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-b751cf0db2aa",
@@ -883,7 +885,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-e36ab22a5421",
@@ -910,7 +912,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-e9d4d378f0f7",
@@ -935,7 +937,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-32447464d655",
@@ -963,7 +965,7 @@
    "work_styles": [
     "Caring & clinical work"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-a346d1ea6d1f",
@@ -987,7 +989,7 @@
     "Audio described",
     "Session"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-47633f4551cf",
@@ -1013,7 +1015,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-5c15789ce7b8",
@@ -1044,7 +1046,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-db802a7096d0",
@@ -1084,7 +1086,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_museum-977d514cf3a6",
@@ -1137,7 +1139,7 @@
     "Creative production",
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-11-29T15:30:50.216135+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-67d2aa06e7db",
@@ -1163,7 +1165,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-f759755dcc45",
@@ -1203,7 +1205,7 @@
     "Fieldwork & outdoors",
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_museum-c6c43503b3ff",
@@ -1227,6 +1229,34 @@
    "last_seen": "2026-10-22T08:15:58.689549+00:00"
   },
   {
+   "id": "british_library-b0663ae6d03d",
+   "title": "Agatha Christie: In your local library",
+   "url": "https://events.bl.uk/events/agatha-christie-in-your-local-library",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-10-02T00:00:00+01:00",
+   "end": "2028-10-02T00:00:00+01:00",
+   "all_day": true,
+   "time_text": "Various dates between October 2026 – October 2028",
+   "ongoing": true,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Discover the extraordinary life, characters and plot-twists of the bestselling novelist of all time, Agatha Christie.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Writing & communication"
+   ],
+   "work_styles": [
+    "Research & discovery"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
    "id": "courtauld-71e6985236e1",
    "title": "Salman Toor: Someone Like You",
    "url": "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/",
@@ -1245,7 +1275,7 @@
    "topics": [
     "Exhibition"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "whitechapel-f7764376d532",
@@ -1266,7 +1296,7 @@
    "topics": [
     "Exhibition"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "whitechapel-243a25f7136d",
@@ -1287,7 +1317,7 @@
    "topics": [
     "Exhibition"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "whitechapel-29562e63862d",
@@ -1311,7 +1341,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_museum-dfc0ab25817d",
@@ -1374,7 +1404,7 @@
     "Medicine & health",
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-dce6b97d2066",
@@ -1414,7 +1444,7 @@
    "work_styles": [
     "Fieldwork & outdoors"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "lse_events-99c3be4d4b3a",
@@ -1442,7 +1472,7 @@
     "Politics",
     "Society"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-2de763c9be9d",
@@ -1476,7 +1506,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-17a2c2509f87",
@@ -1510,7 +1540,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-c73e0dec37e5",
@@ -1545,7 +1575,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-dd29a54c9dce",
@@ -1585,7 +1615,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-2491c14bc083",
@@ -1626,7 +1656,7 @@
     "Research & discovery",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "lse_events-846ab9391c92",
@@ -1657,46 +1687,7 @@
    "careers": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "rigb-461e6949371a",
-   "title": "An introduction to particle physics 2026 (short course)",
-   "url": "https://www.rigb.org/whats-on/introduction-particle-physics-2026-short-course",
-   "source": "rigb",
-   "source_name": "Royal Institution",
-   "start": "2026-10-26T19:00:00+00:00",
-   "end": "2026-11-30T20:30:00+00:00",
-   "all_day": false,
-   "time_text": "7.00pm to 8.30pm (every Monday for 6 weeks)",
-   "ongoing": true,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Physicist Harry Cliff presents a 6-part introduction to particle physics",
-   "venue_name": "The Royal Institution, 21 Albemarle Street",
-   "city": "London",
-   "lat": 51.509,
-   "lon": -0.1422,
-   "online": false,
-   "price_text": "Standard £400 Members £340  This covers all six sessions; Eventbrite booking fee not included",
-   "is_free": false,
-   "price_from": 340.0,
-   "currency": "GBP",
-   "booking_url": "https://www.eventbrite.co.uk/e/an-introduction-to-particle-physics-2026-short-course-tickets-1993909107816?aff=oddtdtcreator",
-   "booking": "required",
-   "audiences": [
-    "adults"
-   ],
-   "age_text": "Adults",
-   "topics": [
-    "Physics",
-    "Technology and engineering"
-   ],
-   "careers": [
-    "Physics & space"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "estorick-e0cec056e1f5",
@@ -1721,7 +1712,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-29T15:30:50.216135+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-ffdf35055753",
@@ -1749,35 +1740,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "british_library-b0663ae6d03d",
-   "title": "Agatha Christie: In your local library",
-   "url": "https://events.bl.uk/events/agatha-christie-in-your-local-library",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-10-30T00:00:00+00:00",
-   "end": "2028-10-30T00:00:00+00:00",
-   "all_day": true,
-   "time_text": "Various dates between October 2026 – October 2028",
-   "ongoing": true,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Discover the extraordinary life, characters and plot-twists of the bestselling novelist of all time, Agatha Christie.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "careers": [
-    "Writing & communication"
-   ],
-   "work_styles": [
-    "Research & discovery"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-e0bb3a0b2b2c",
@@ -1812,7 +1775,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "whitechapel-407f71a003e5",
@@ -1839,7 +1802,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-887fe4027802",
@@ -1867,7 +1830,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-86b1d55a9b99",
@@ -1906,7 +1869,7 @@
    "work_styles": [
     "Fieldwork & outdoors"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-15be381b8061",
@@ -1914,7 +1877,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-01-17T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -1933,7 +1896,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "bank_of_england_museum-8c1ea8eb56a2",
@@ -1941,7 +1904,7 @@
    "url": "https://www.bankofengland.co.uk/museum",
    "source": "bank_of_england_museum",
    "source_name": "Bank of England Museum",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -1968,9 +1931,9 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "provenance": "Built from https://www.bankofengland.co.uk/museum as fetched on 2026-11-30. The page calls itself “Museum”. Confirmed on the page: “Free to visit”; “Monday to Friday, 10am to 5pm”.",
-   "verified_on": "2026-11-30",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "provenance": "Built from https://www.bankofengland.co.uk/museum as fetched on 2026-12-02. The page calls itself “Museum”. Confirmed on the page: “Free to visit”; “Monday to Friday, 10am to 5pm”.",
+   "verified_on": "2026-12-02",
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_engineering_outreach-f46fbb296147",
@@ -1978,7 +1941,7 @@
    "url": "https://www.eng.cam.ac.uk/outreach",
    "source": "cam_engineering_outreach",
    "source_name": "Cambridge Engineering outreach",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2002,8 +1965,8 @@
     "Design & making",
     "Working with people"
    ],
-   "provenance": "Built from https://www.eng.cam.ac.uk/outreach as fetched on 2026-11-30. The page calls itself “Page has moved”. The page no longer mentions “utreach”, so it may have been repurposed — check the link.",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "provenance": "Built from https://www.eng.cam.ac.uk/outreach as fetched on 2026-12-02. The page calls itself “Page has moved”. The page no longer mentions “utreach”, so it may have been repurposed — check the link.",
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museum_technology-04ee29daeeac",
@@ -2011,7 +1974,7 @@
    "url": "https://www.museumoftechnology.com/whats-on/",
    "source": "cam_museum_technology",
    "source_name": "Cambridge Museum of Technology",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2031,9 +1994,9 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "provenance": "Built from https://www.museumoftechnology.com/whats-on/ as fetched on 2026-11-30. The page calls itself “Events — Cambridge Museum of Technology”.",
-   "verified_on": "2026-11-30",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "provenance": "Built from https://www.museumoftechnology.com/whats-on/ as fetched on 2026-12-02. The page calls itself “Events — Cambridge Museum of Technology”.",
+   "verified_on": "2026-12-02",
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-537850e68d7f",
@@ -2041,7 +2004,7 @@
    "url": "https://www.vam.ac.uk/event/EaoZE75eXB/design-club-11-14-oct-2026-mar-2027",
    "source": "va_young_people",
    "source_name": "V&A Young People",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-03-13T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2078,7 +2041,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-056bd68c363b",
@@ -2086,7 +2049,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-01-03T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2107,7 +2070,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-14fbf79d0aeb",
@@ -2115,7 +2078,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/gathering-ground",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-03-07T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2137,7 +2100,7 @@
     "Environment & climate",
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-d08e82abb73e",
@@ -2145,7 +2108,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-04-11T00:00:00+01:00",
    "all_day": true,
    "ongoing": true,
@@ -2169,7 +2132,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-90ac83e2d0b3",
@@ -2177,7 +2140,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-05-03T00:00:00+01:00",
    "all_day": true,
    "ongoing": true,
@@ -2195,7 +2158,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-db48ebcf9a0d",
@@ -2203,7 +2166,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-02-21T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2226,7 +2189,7 @@
     "Creative production",
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-b5b505fab81a",
@@ -2234,7 +2197,7 @@
    "url": "https://www.vam.ac.uk/event/NGY9LZGDjL/v-a-east-make-space-oct-dec-2026",
    "source": "va_young_people",
    "source_name": "V&A Young People",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2026-12-10T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2268,7 +2231,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-aba8b8430ea5",
@@ -2276,7 +2239,7 @@
    "url": "https://www.vam.ac.uk/event/e4Q1adGX5qY/meet-the-designer-christie-swallow-2026",
    "source": "va_young_people",
    "source_name": "V&A Young People",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2026-12-12T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2313,7 +2276,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "old_bailey-8b62944aa8c4",
@@ -2321,7 +2284,7 @@
    "url": "https://www.cityoflondon.gov.uk/about-us/law-historic-governance/central-criminal-court",
    "source": "old_bailey",
    "source_name": "Old Bailey public galleries",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2345,9 +2308,9 @@
    "careers": [
     "Law & justice"
    ],
-   "provenance": "Built from https://www.cityoflondon.gov.uk/about-us/law-historic-governance/central-criminal-court as fetched on 2026-11-30. The page calls itself “Central Criminal Court”. Confirmed on the page: “no admission for children under 14”; “photographic identification”.",
-   "verified_on": "2026-11-30",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "provenance": "Built from https://www.cityoflondon.gov.uk/about-us/law-historic-governance/central-criminal-court as fetched on 2026-12-02. The page calls itself “Central Criminal Court”. Confirmed on the page: “no admission for children under 14”; “photographic identification”.",
+   "verified_on": "2026-12-02",
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-0b30936a48a8",
@@ -2355,7 +2318,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-britain/zineb-sedira",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-01-17T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2376,7 +2339,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "science_museum-97a747036909",
@@ -2384,7 +2347,7 @@
    "url": "https://www.sciencemuseum.org.uk/see-and-do/technicians-david-sainsbury-gallery",
    "source": "science_museum",
    "source_name": "Science Museum",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2410,9 +2373,9 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "provenance": "Built from https://www.sciencemuseum.org.uk/see-and-do/technicians-david-sainsbury-gallery as fetched on 2026-11-30. The page calls itself “Technicians: The David Sainsbury Gallery | Science Museum”. Confirmed on the page: “Free entry”; “Open daily”.",
-   "verified_on": "2026-11-30",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "provenance": "Built from https://www.sciencemuseum.org.uk/see-and-do/technicians-david-sainsbury-gallery as fetched on 2026-12-02. The page calls itself “Technicians: The David Sainsbury Gallery | Science Museum”. Confirmed on the page: “Free entry”; “Open daily”.",
+   "verified_on": "2026-12-02",
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-6663db4969c1",
@@ -2420,7 +2383,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-02-14T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2439,7 +2402,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "supreme_court-f670595e50c6",
@@ -2447,7 +2410,7 @@
    "url": "https://www.supremecourt.uk/tours",
    "source": "supreme_court",
    "source_name": "UK Supreme Court tours",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2471,9 +2434,9 @@
    "work_styles": [
     "Working with people"
    ],
-   "provenance": "Built from https://www.supremecourt.uk/tours as fetched on 2026-11-30. The page calls itself “Tours - UK Supreme Court”. Confirmed on the page: “Monday to Friday during term times”.",
-   "verified_on": "2026-11-30",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "provenance": "Built from https://www.supremecourt.uk/tours as fetched on 2026-12-02. The page calls itself “Tours - UK Supreme Court”. Confirmed on the page: “Monday to Friday during term times”.",
+   "verified_on": "2026-12-02",
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-508a9d4f2b8f",
@@ -2481,7 +2444,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2027-04-11T00:00:00+01:00",
    "all_day": true,
    "ongoing": true,
@@ -2500,7 +2463,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-642789d28837",
@@ -2508,7 +2471,7 @@
    "url": "https://www.vam.ac.uk/event/r4E9edb4/yva-schools-design-takeover-ks3-autumn-2026",
    "source": "va_young_people",
    "source_name": "V&A Young People",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "end": "2026-12-10T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2546,7 +2509,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "design_museum-e2ddddfff9fb",
@@ -2554,7 +2517,7 @@
    "url": "https://designmuseum.org/whats-on",
    "source": "design_museum",
    "source_name": "the Design Museum",
-   "start": "2026-11-30T00:00:00+00:00",
+   "start": "2026-12-02T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2579,343 +2542,9 @@
     "Creative production",
     "Design & making"
    ],
-   "provenance": "Built from https://designmuseum.org/whats-on as fetched on 2026-11-30. The page calls itself “What's on”.",
-   "verified_on": "2026-11-30",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "rigb-07033f097aef",
-   "title": "CHRISTMAS LECTURES rehearsal night",
-   "url": "https://www.rigb.org/whats-on/christmas-lectures-rehearsal-night",
-   "source": "rigb",
-   "source_name": "Royal Institution",
-   "start": "2026-11-30T18:00:00+00:00",
-   "end": "2026-11-30T19:30:00+00:00",
-   "all_day": false,
-   "time_text": "6.00pm – 7.30pm",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Be part of the audience for our rehearsal night! Help us try out demo and experiment ideas and get a sneak peak at this years' Lectures.",
-   "venue_name": "The Royal Institution, 21 Albemarle Street",
-   "city": "London",
-   "lat": 51.509,
-   "lon": -0.1422,
-   "online": false,
-   "price_text": "Standard: £10 / Concessions: £7 / Ri Members and Patrons: FREE",
-   "is_free": false,
-   "price_from": 7.0,
-   "currency": "GBP",
-   "booking_url": "https://www.eventbrite.co.uk/e/christmas-lectures-rehearsal-night-2026-tickets-2000182288067?aff=oddtdtcreator",
-   "booking": "required",
-   "audiences": [
-    "adults",
-    "children",
-    "teens"
-   ],
-   "age_text": "Adults, Children 12 and under, Young people 13+",
-   "topics": [
-    "CHRISTMAS LECTURES",
-    "Talks and shows"
-   ],
-   "careers": [
-    "Teaching & outreach"
-   ],
-   "work_styles": [
-    "Research & discovery"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "british_library-f0f5d395388d",
-   "title": "Christie: The Writer's Writer",
-   "url": "https://events.bl.uk/events/christie-the-writers-writer",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-11-30T19:00:00+00:00",
-   "all_day": false,
-   "time_text": "Monday 30 November 19.00",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "with Jan Carson, Bobby Seagull, Shrabani Basu and Jeremy Vine.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "careers": [
-    "Writing & communication"
-   ],
-   "work_styles": [
-    "Writing & communication"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "talks_cam_public-c70179d272e3",
-   "title": "CSAR lecture: Looking inside the box: PET imaging and blood tests as windows into brain biology in dementia - Dr. Maura Malpetti, Dept. Clinical Neurosciences; UK Dementia Research Institute",
-   "url": "https://talks.cam.ac.uk/show/index/5462",
-   "source": "talks_cam_public",
-   "source_name": "Major Public Lectures in Cambridge",
-   "start": "2026-11-30T19:30:00+00:00",
-   "end": "2026-11-30T21:00:00+00:00",
-   "all_day": false,
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "How molecular imaging and soluble markers reveal pathology and inflammation change in dementia. Dementia arises from a complex interplay of protein accumulation, inflammation, synaptic dysfunction and neurodegeneration. Understanding these processes in living people is essential for earlier diagnosis, more accurate prognosis and the development of effective treatments. In this lecture, Dr Maura Malpetti will discuss how positron emission tomography (PET) imaging and emerging blood tests can be combined to provide complementary windows onto brain biology in dementia. PET enables researchers to visualise and quantify molecular processes within the brain, including abnormal protein deposition, neuroinflammation, synaptic loss and altered metabolism. Blood-based biomarkers offer a more scalable and repeatable way to measure biological change across larger populations and over time. Open to all. See https://www.csar.org.uk/lectures/ (https://www.csar.org.uk/lectures/) for more details. Book at BookWhen (https://bookwhen.com/csar).",
-   "venue_name": "Location: Wolfson Lecture Theatre, Churchill College, and Zoom",
-   "city": "Cambridge",
-   "online": false,
-   "topics": [
-    "Applied research",
-    "Public lecture"
-   ],
-   "careers": [
-    "Medicine & health",
-    "Biology, ecology & vets"
-   ],
-   "work_styles": [
-    "Caring & clinical work",
-    "Data & quantitative analysis",
-    "Research & discovery"
-   ],
-   "provenance": "also listed by talks_cam_csar",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "british_library-9c9acacd8ede",
-   "title": "Coaching session 4: Financial planning",
-   "url": "https://events.bl.uk/events/coaching-session-4-financial-planning",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-12-01T10:00:00+00:00",
-   "end": "2026-12-18T11:00:00+00:00",
-   "all_day": false,
-   "time_text": "Tuesday 1 10.00 – Friday 18 December 11.00",
-   "ongoing": true,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "These coaching sessions will guide you through the fundamentals of starting a business.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "careers": [
-    "Business & entrepreneurship"
-   ],
-   "work_styles": [
-    "Enterprise & leadership"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "british_library-8d4b747f3ac2",
-   "title": "Putting AI to Work in Your Business",
-   "url": "https://events.bl.uk/events/putting-ai-to-work-in-your-business",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-12-01T10:00:00+00:00",
-   "all_day": false,
-   "time_text": "Tuesday 1 December 10.00",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Explore practical ways to use AI for content, everyday tasks and business workflows.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "price_text": "Free",
-   "is_free": true,
-   "price_from": 0.0,
-   "careers": [
-    "Computing & AI"
-   ],
-   "work_styles": [
-    "Enterprise & leadership"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "wellcome-82dce7def4ce",
-   "title": "World AIDS Day: Connected Threads",
-   "url": "https://wellcomecollection.org/events/aszMUBEAACkAuSJb",
-   "source": "wellcome",
-   "source_name": "Wellcome Collection",
-   "start": "2026-12-01T10:00:00+00:00",
-   "end": "2026-12-01T12:00:00+00:00",
-   "all_day": true,
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "city": "London",
-   "lat": 51.526,
-   "lon": -0.1337,
-   "online": false,
-   "topics": [
-    "British Sign Language interpreted",
-    "Relaxed",
-    "Session"
-   ],
-   "careers": [
-    "Medicine & health"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "british_library-0d33d53a16ac",
-   "title": "Coaching session 1: Is starting a business for me?",
-   "url": "https://events.bl.uk/events/coaching-session-1-is-starting-a-business-for-me",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-12-01T14:00:00+00:00",
-   "end": "2026-12-17T10:00:00+00:00",
-   "all_day": false,
-   "time_text": "Tuesday 1 14.00 – Thursday 17 December 10.00",
-   "ongoing": true,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "These coaching sessions will guide you through the fundamentals of starting a business.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "careers": [
-    "Business & entrepreneurship"
-   ],
-   "work_styles": [
-    "Enterprise & leadership"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "british_library-c88b0314c8e0",
-   "title": "Libraries and Positive Climate Action: Climate Resilience",
-   "url": "https://events.bl.uk/events/libraries-and-positive-climate-action-climate-resilience",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-12-01T16:00:00+00:00",
-   "all_day": false,
-   "time_text": "Tuesday 1 December 16.00",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Hear how libraries and cultural organisations around the world are responding to the challenges of climate change.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "price_text": "Free",
-   "is_free": true,
-   "price_from": 0.0,
-   "careers": [
-    "Environment & climate"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "lse_events-97fbbf73d764",
-   "title": "Who builds world order when the hegemon won't?",
-   "url": "https://www.lse.ac.uk/international-relations/events/2026/who-builds-world-order-when-the-hegemon-wont",
-   "source": "lse_events",
-   "source_name": "LSE public events",
-   "start": "2026-12-01T18:15:00+00:00",
-   "all_day": true,
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Tuesday 1 December 2026 6.15pm - 7.30pm",
-   "venue_name": "In-person public event (MAR 1.04, Marshall Building)",
-   "city": "London",
-   "lat": 51.5144,
-   "lon": -0.1165,
-   "online": false,
-   "topics": [
-    "Economics",
-    "Public policy",
-    "Law",
-    "Politics",
-    "Society"
-   ],
-   "work_styles": [
-    "Design & making"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "lse_events-7dcbf7ac8d7a",
-   "title": "British progress and the centre-right",
-   "url": "https://www.lse.ac.uk/events/british-progress",
-   "source": "lse_events",
-   "source_name": "LSE public events",
-   "start": "2026-12-01T18:30:00+00:00",
-   "all_day": true,
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Tuesday 1 December 2026 6.30pm - 8pm",
-   "venue_name": "In-person and online public event (Sheikh Zayed Theatre, Cheng Kin Ku Building)",
-   "city": "London",
-   "lat": 51.5144,
-   "lon": -0.1165,
-   "online": false,
-   "topics": [
-    "Economics",
-    "Public policy",
-    "Law",
-    "Politics",
-    "Society"
-   ],
-   "careers": [
-    "Politics & public service"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
-  },
-  {
-   "id": "lse_events-aa682542a55e",
-   "title": "What makes cities sustainable? Soft infrastructures for sustainable urban societies",
-   "url": "https://www.lse.ac.uk/geography-and-environment/events/2026/what-makes-cities-sustainable",
-   "source": "lse_events",
-   "source_name": "LSE public events",
-   "start": "2026-12-01T18:30:00+00:00",
-   "all_day": true,
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Tuesday 1 December 2026 6.30pm - 8pm",
-   "venue_name": "In-person public event (LSE campus, venue tbc to ticketholders)",
-   "city": "London",
-   "lat": 51.5144,
-   "lon": -0.1165,
-   "online": false,
-   "topics": [
-    "Economics",
-    "Public policy",
-    "Law",
-    "Politics",
-    "Society"
-   ],
-   "careers": [
-    "Environment & climate"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "provenance": "Built from https://designmuseum.org/whats-on as fetched on 2026-12-02. The page calls itself “What's on”.",
+   "verified_on": "2026-12-02",
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-1069f62f6d64",
@@ -2950,7 +2579,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-2bfd9a151859",
@@ -2981,7 +2610,7 @@
     "Design & making",
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-84ae824ed27d",
@@ -3022,7 +2651,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-2766a3a04862",
@@ -3051,7 +2680,7 @@
     "Enterprise & leadership",
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-861aaf4952c1",
@@ -3089,7 +2718,7 @@
     "Biology, ecology & vets",
     "Teaching & outreach"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-ccd2a4a06257",
@@ -3116,7 +2745,7 @@
    "careers": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-5eb59f2d8a11",
@@ -3155,7 +2784,7 @@
     "Enterprise & leadership",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "lse_events-87af4a82ceae",
@@ -3185,7 +2814,7 @@
    "careers": [
     "Politics & public service"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "lse_events-221930ba6aea",
@@ -3215,7 +2844,7 @@
    "careers": [
     "History & archaeology"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "lse_events-022df875691f",
@@ -3245,7 +2874,7 @@
    "careers": [
     "Politics & public service"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-ebc036554bd3",
@@ -3285,7 +2914,7 @@
     "Creative production",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "lse_events-d83c8d7f59fc",
@@ -3312,7 +2941,7 @@
     "Politics",
     "Society"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-7b26e7610d9a",
@@ -3343,7 +2972,7 @@
     "Creative production",
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "lse_events-5507e308d43d",
@@ -3376,7 +3005,7 @@
    "work_styles": [
     "Argument & advocacy"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-b663387f7752",
@@ -3400,7 +3029,7 @@
    "careers": [
     "Law & justice"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-f6cc788652f2",
@@ -3441,7 +3070,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-37dd71405c66",
@@ -3466,7 +3095,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-c4d6fa6c395a",
@@ -3487,7 +3116,7 @@
    "lat": 51.5299,
    "lon": -0.1276,
    "online": false,
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-182ff77b389a",
@@ -3531,7 +3160,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-80da67245d01",
@@ -3573,7 +3202,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-d29ad3e9d4df",
@@ -3617,7 +3246,7 @@
     "Research & discovery",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-2dba00487d8f",
@@ -3648,7 +3277,7 @@
     "Wheelchair accessible",
     "Workshop"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-4d6baaf8a0f5",
@@ -3690,7 +3319,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-64749b35ea2f",
@@ -3718,7 +3347,7 @@
     "Writing & communication"
    ],
    "provenance": "the source gave an end (2026-12-06) before the start (2026-12-06), so it was dropped",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-868010850a3a",
@@ -3759,7 +3388,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-82768ac3f04c",
@@ -3787,7 +3416,7 @@
     "Design & making"
    ],
    "provenance": "the source gave an end (2026-12-06) before the start (2026-12-06), so it was dropped",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-c298ccf45e40",
@@ -3827,7 +3456,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "lse_events-e737e3ec176e",
@@ -3857,7 +3486,7 @@
    "careers": [
     "Politics & public service"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-e1c0dada9d65",
@@ -3882,7 +3511,7 @@
     "Psychology & neuroscience",
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "royal_society-3b9f97dfacdf",
@@ -3907,7 +3536,7 @@
    "topics": [
     "Research science"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-ab197647c715",
@@ -3937,7 +3566,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "hunterian_museum-c000e88b9b2c",
@@ -3968,7 +3597,7 @@
     "Arts & performance",
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-4782144c6613",
@@ -3998,7 +3627,7 @@
    "work_styles": [
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "lse_events-6591cc6fb1b0",
@@ -4029,7 +3658,64 @@
     "Environment & climate",
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "lse_events-719caacde75c",
+   "title": "Trigger points: inequality and political polarisation in contemporary society",
+   "url": "https://www.lse.ac.uk/international-inequalities/events/public-events/trigger-points",
+   "source": "lse_events",
+   "source_name": "LSE public events",
+   "start": "2026-12-08T18:30:00+00:00",
+   "all_day": true,
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Tuesday 8 December 2026 6.30pm - 8pm",
+   "venue_name": "In-person and online public event (Malaysia Auditorium, Centre Building)",
+   "city": "London",
+   "lat": 51.5144,
+   "lon": -0.1165,
+   "online": false,
+   "topics": [
+    "Economics",
+    "Public policy",
+    "Law",
+    "Politics",
+    "Society"
+   ],
+   "careers": [
+    "Politics & public service"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "lse_events-b667681b097f",
+   "title": "LSE Christmas Concert 2026",
+   "url": "https://www.lse.ac.uk/events/arts-and-music/lse-christmas-concert-2026",
+   "source": "lse_events",
+   "source_name": "LSE public events",
+   "start": "2026-12-08T19:00:00+00:00",
+   "all_day": true,
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Tuesday 8 December 2026 7pm - 9pm",
+   "venue_name": "St Clement Danes Church, Strand",
+   "city": "London",
+   "lat": 51.5144,
+   "lon": -0.1165,
+   "online": false,
+   "topics": [
+    "Economics",
+    "Public policy",
+    "Law",
+    "Politics",
+    "Society"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-fd3407cec27a",
@@ -4070,7 +3756,37 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "lse_events-64b0454ceec4",
+   "title": "Is Bitcoin the way to a better money? Is gold?",
+   "url": "https://www.lse.ac.uk/hayek/events/future-of-money-bitcoin-gold",
+   "source": "lse_events",
+   "source_name": "LSE public events",
+   "start": "2026-12-09T18:30:00+00:00",
+   "all_day": true,
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Wednesday 9 December 2026 6.30pm - 8pm",
+   "venue_name": "In-person public event (PAN.G01, Pankhurst House)",
+   "city": "London",
+   "lat": 51.5144,
+   "lon": -0.1165,
+   "online": false,
+   "topics": [
+    "Economics",
+    "Public policy",
+    "Law",
+    "Politics",
+    "Society"
+   ],
+   "careers": [
+    "Finance & economics"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-823ea775d352",
@@ -4112,7 +3828,7 @@
     "Research & discovery",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-865d5bd88077",
@@ -4138,7 +3854,7 @@
     "Session",
     "Wheelchair accessible"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-987823371ea0",
@@ -4162,7 +3878,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-8766a6a74e1b",
@@ -4195,7 +3911,7 @@
    "careers": [
     "Teaching & outreach"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-4599c965cc1f",
@@ -4227,7 +3943,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-e4afb28e7128",
@@ -4263,7 +3979,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-77330ed2452b",
@@ -4302,7 +4018,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-b0bd615c33e9",
@@ -4342,7 +4058,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-6efc878f99e3",
@@ -4370,7 +4086,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-f6dcb78b41b6",
@@ -4414,7 +4130,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-68600ad54165",
@@ -4449,7 +4165,7 @@
     "Design & making",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-4d8b47388bff",
@@ -4491,7 +4207,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-d911aeb2b2d9",
@@ -4535,7 +4251,7 @@
     "Research & discovery",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-c79e337319c0",
@@ -4574,7 +4290,7 @@
    "careers": [
     "Teaching & outreach"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-ec8421b19129",
@@ -4616,7 +4332,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-67382fab0ebe",
@@ -4643,7 +4359,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "hunterian_museum-be8b58037a9f",
@@ -4673,7 +4389,7 @@
    "careers": [
     "Teaching & outreach"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-d3025789e8db",
@@ -4698,7 +4414,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-5e9ecec87478",
@@ -4726,7 +4442,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-894fbb7137ce",
@@ -4766,7 +4482,35 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-9c9acacd8ede",
+   "title": "Coaching session 4: Financial planning",
+   "url": "https://events.bl.uk/events/coaching-session-4-financial-planning",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-12-16T11:00:00+00:00",
+   "end": "2026-12-18T11:00:00+00:00",
+   "all_day": false,
+   "time_text": "Wednesday 16 11.00 – Friday 18 December 11.00",
+   "ongoing": true,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "These coaching sessions will guide you through the fundamentals of starting a business.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Business & entrepreneurship"
+   ],
+   "work_styles": [
+    "Enterprise & leadership"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-6ed5cc9bf96d",
@@ -4804,7 +4548,7 @@
     "Biology, ecology & vets",
     "Teaching & outreach"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-eca63d42c8f1",
@@ -4836,7 +4580,34 @@
     "Design & making",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-0d33d53a16ac",
+   "title": "Coaching session 1: Is starting a business for me?",
+   "url": "https://events.bl.uk/events/coaching-session-1-is-starting-a-business-for-me",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-12-17T10:00:00+00:00",
+   "all_day": false,
+   "time_text": "Thursday 17 December 10.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "These coaching sessions will guide you through the fundamentals of starting a business.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Business & entrepreneurship"
+   ],
+   "work_styles": [
+    "Enterprise & leadership"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-d3346af63f08",
@@ -4872,7 +4643,7 @@
    "careers": [
     "Teaching & outreach"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "hunterian_museum-fe3922aa4f75",
@@ -4905,7 +4676,7 @@
    "work_styles": [
     "Caring & clinical work"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-42874912a7c5",
@@ -4930,12 +4701,12 @@
    "topics": [
     "Members Only"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-60ad263e8b94",
-   "title": "NINAGAWA Mika: Book signing and meet & greet",
-   "url": "https://thephotographersgallery.org.uk/whats-on/ninagawa-mika-book-signing-and-meet-greet",
+   "title": "Special Event: NINAGAWA Mika – book signing",
+   "url": "https://thephotographersgallery.org.uk/whats-on/special-event-ninagawa-mika-book-signing",
    "source": "photographers_gallery",
    "source_name": "The Photographers' Gallery",
    "start": "2026-12-17T18:00:00+00:00",
@@ -4946,17 +4717,20 @@
    "anytime": false,
    "exhibition": false,
    "status": "scheduled",
-   "summary": "Come and meet acclaimed Japanese artist NINAGAWA Mika",
+   "summary": "Meet acclaimed artist NINAGAWA Mika on a rare London visit",
    "venue_name": "The Photographers' Gallery, Ramillies Street",
    "city": "London",
    "online": false,
+   "price_text": "Free, all welcome",
+   "is_free": true,
+   "price_from": 0.0,
    "topics": [
     "Bookshop Event"
    ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
    "careers": [
     "Arts & performance"
-   ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   ]
   },
   {
    "id": "cam_museums-4703c79d9603",
@@ -4992,7 +4766,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "rigb-5ea512f52b33",
@@ -5030,7 +4804,7 @@
    "careers": [
     "Computing & AI"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "rigb-f42d96ef0713",
@@ -5077,7 +4851,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-cbdbb7570177",
@@ -5121,7 +4895,7 @@
     "Research & discovery",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-31848273acf5",
@@ -5163,7 +4937,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "rigb-f9921b43ba16",
@@ -5204,7 +4978,7 @@
    "careers": [
     "Chemistry & materials"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-faebd2d4ff0d",
@@ -5247,7 +5021,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-be30e2f0dbff",
@@ -5276,7 +5050,7 @@
     "Creative production",
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-123e00553104",
@@ -5304,7 +5078,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-a644d75d366d",
@@ -5332,7 +5106,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-d421594ea471",
@@ -5360,7 +5134,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-a4c74fe18fce",
@@ -5391,7 +5165,7 @@
     "Medicine & health",
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-9812280f1f3d",
@@ -5431,7 +5205,7 @@
    "work_styles": [
     "Fieldwork & outdoors"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-07cef76ffa80",
@@ -5458,7 +5232,48 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-76212f6d5dd0",
+   "title": "A celebration of women in science (Online only)",
+   "url": "https://www.rigb.org/whats-on/celebration-women-science-online-only",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-01-13T19:00:00+00:00",
+   "end": "2027-01-13T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "A series of diverse short talks highlighting some exciting, and sometimes less well-known, stories of important women in science.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Livestream audience: pay what you can (£5 minimum; £3 members and patrons); Eventbrite booking fee not included.)",
+   "is_free": false,
+   "price_from": 3.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/a-celebration-of-women-in-science-online-only-tickets-2004760161610?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "History of science",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-b1b3e9fcc8bf",
@@ -5495,7 +5310,47 @@
    "careers": [
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-e7ce07528279",
+   "title": "Bees: The science of big agriculture (online only)",
+   "url": "https://www.rigb.org/whats-on/bees-science-big-agriculture-online-only",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-01-19T19:00:00+00:00",
+   "end": "2027-01-19T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "What is the ecological cost of modern industrial farming? Jennie Durant explores this question through the story of America's bees.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Livestream audience: pay what you can (£5 minimum, £3 members and patrons); Eventbrite booking fee not included.)",
+   "is_free": false,
+   "price_from": 3.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/bees-the-science-of-big-agriculture-online-only-tickets-2004763009127?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Climate",
+    "Natural world",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Biology, ecology & vets"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "royal_society-e4b02dbfb0c8",
@@ -5523,7 +5378,7 @@
    "careers": [
     "Physics & space"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-ac4a78bc11d0",
@@ -5564,7 +5419,40 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "photographers_gallery-546eda599882",
+   "title": "Discussion and Book Launch: Green Archiving - Imaginaries of Archival Futures",
+   "url": "https://thephotographersgallery.org.uk/whats-on/discussion-and-book-launch-green-archiving-imaginaries-archival-futures",
+   "source": "photographers_gallery",
+   "source_name": "The Photographers' Gallery",
+   "start": "2027-01-21T18:30:00+00:00",
+   "end": "2027-01-21T20:00:00+00:00",
+   "all_day": false,
+   "time_text": "18.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Join Annet Dekker, Ofri Cnaani, Nancy Mauro-Flude, Linda Hilfling and Kristoffer Gansing to discuss, exchange and collectively imagine the futures of digital preservation and archiving.",
+   "venue_name": "The Photographers' Gallery, Ramillies Street",
+   "city": "London",
+   "online": false,
+   "price_text": "£10 (£7.50 concession) each or combined ticket offer with the book",
+   "is_free": false,
+   "price_from": 7.5,
+   "currency": "GBP",
+   "booking_url": "https://thephotographersgallery.ticketsolve.com/ticketbooth/shows/1173696499/events/428931362",
+   "booking": "required",
+   "topics": [
+    "Talks & Events"
+   ],
+   "careers": [
+    "Environment & climate",
+    "Computing & AI"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-a6ef7d992edb",
@@ -5601,7 +5489,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-080eff53dcb2",
@@ -5644,7 +5532,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-7c881b61d68e",
@@ -5688,7 +5576,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-a712877790b3",
@@ -5731,7 +5619,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-afe65f1c6b7e",
@@ -5771,7 +5659,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-dc012a4feec4",
@@ -5814,7 +5702,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-448622142d7c",
@@ -5842,7 +5730,7 @@
    "work_styles": [
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-89faf41765c1",
@@ -5869,7 +5757,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_darwin-f119efc01440",
@@ -5898,7 +5786,7 @@
     "Politics & public service"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-b8276c880616",
@@ -5922,7 +5810,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-e39a33c8aad4",
@@ -5955,7 +5843,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-cce8e893be68",
@@ -5990,7 +5878,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-a1b3ecd383c8",
@@ -6025,7 +5913,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-5d7db1cd2ccb",
@@ -6067,7 +5955,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-c9ce86982d0b",
@@ -6103,7 +5991,7 @@
     "Design & making",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_darwin-47e5cd957554",
@@ -6135,7 +6023,65 @@
     "Writing & communication"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-2f21d85e4ee8",
+   "title": "Michael Wood on King Æthelstan",
+   "url": "https://events.bl.uk/events/michael-wood-on-king-æthelstan",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-01-29T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Friday 29 January 2027 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Discover the remarkable story of England’s first king with Michael Wood.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "work_styles": [
+    "Research & discovery"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ]
+  },
+  {
+   "id": "photographers_gallery-b7ca03bf0ce3",
+   "title": "Listening session: Sounds of Sanlé Sory with TrYb",
+   "url": "https://thephotographersgallery.org.uk/whats-on/listening-session-sounds-sanle-sory-tryb",
+   "source": "photographers_gallery",
+   "source_name": "The Photographers' Gallery",
+   "start": "2027-01-30T19:00:00+00:00",
+   "end": "2027-01-30T21:00:00+00:00",
+   "all_day": false,
+   "time_text": "6.30–9pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Join TrYb for this intimate session of curated tracks",
+   "venue_name": "The Photographers' Gallery, Ramillies Street",
+   "city": "London",
+   "online": false,
+   "price_text": "£20 / £16",
+   "is_free": false,
+   "price_from": 16.0,
+   "currency": "GBP",
+   "booking_url": "https://thephotographersgallery.ticketsolve.com/shows/1173696639/events",
+   "booking": "required",
+   "topics": [
+    "Talks & Events"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-a74b713953dd",
@@ -6176,7 +6122,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-b97024ed3213",
@@ -6204,7 +6150,82 @@
     "Film, animation & media",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-029fe69758b2",
+   "title": "Lunchtime Lecture: Meet the Christie Curators",
+   "url": "https://events.bl.uk/events/lunchtime-lecture-meet-the-christie-curators-3",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-01T12:30:00+00:00",
+   "all_day": false,
+   "time_text": "Monday 1 February 2027 12.30",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Get behind the scenes of the Agatha Christie exhibition.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Design, making & architecture",
+    "Film, animation & media",
+    "Writing & communication"
+   ],
+   "work_styles": [
+    "Creative production",
+    "Writing & communication"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-7c20ce84d4f9",
+   "title": "An introduction to metaphysics 2027 (Short course)",
+   "url": "https://www.rigb.org/whats-on/introduction-metaphysics-2027-short-course",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-02-01T19:00:00+00:00",
+   "end": "2027-03-08T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm to 8.30pm (every Monday for 6 weeks)",
+   "ongoing": true,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Philosopher of science Alexander Franklin presents a brand new 6-part introduction to metaphysics.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Standard £400 Members £340  This covers all six sessions; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 340.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/an-introduction-to-metaphysics-2027-short-course-tickets-2005487176130?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Art, culture and society",
+    "Natural world",
+    "Physics"
+   ],
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "royal_society-4616d4fd4a77",
@@ -6229,7 +6250,7 @@
    "topics": [
     "Research science"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-60e4472e2425",
@@ -6259,7 +6280,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-07a7a0f58a34",
@@ -6296,7 +6317,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-60de45f89362",
@@ -6320,7 +6341,7 @@
    "careers": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_darwin-80c80e7c862d",
@@ -6357,7 +6378,7 @@
     "Research & discovery"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-38901505f489",
@@ -6382,7 +6403,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-7cb8b06b2b32",
@@ -6410,7 +6431,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-b60176c38f1f",
@@ -6438,7 +6459,46 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-a29bf79a58da",
+   "title": "Is time real?",
+   "url": "https://www.rigb.org/whats-on/time-real",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-02-08T07:00:00+00:00",
+   "end": "2027-02-08T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Jim Al-Khalili returns to the Ri to delve in to the fundamental nature of time and how we experience it.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/is-time-real-theatre-tickets-2004770671044?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Physics",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Physics & space"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-85a5e56705ac",
@@ -6469,7 +6529,33 @@
     "Creative production",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-70a106b03b75",
+   "title": "The Freedom to Read: Why Libraries Matter to Democracy",
+   "url": "https://events.bl.uk/events/2027-bryant-lecture-that-librarian-amanda-jones",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-08T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Monday 8 February 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Join award-winning Librarian Amanda Jones for the 30th annual Bryant Lecture.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ]
   },
   {
    "id": "british_library-38680da4b6df",
@@ -6502,7 +6588,7 @@
     "Design & making",
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_public-f87f5bf47243",
@@ -6533,7 +6619,37 @@
     "Research & discovery"
    ],
    "provenance": "the source gave an end (2017-02-10) before the start (2027-02-10), so it was dropped",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-4303b74c0718",
+   "title": "Lunchtime Lecture: Christie's Photography",
+   "url": "https://events.bl.uk/events/lunchtime-lecture-christies-photography",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-11T13:00:00+00:00",
+   "all_day": false,
+   "time_text": "Thursday 11 February 2027 13.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Beyond the Books – see the world through Agatha Christie's eyes.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Film, animation & media"
+   ],
+   "work_styles": [
+    "Creative production"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-3ba93f1a7c06",
@@ -6568,7 +6684,33 @@
     "Creative production",
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-5e96c43e8553",
+   "title": "At Home with Agatha: Servants and the Social Order",
+   "url": "https://events.bl.uk/events/at-home-with-agatha-servants-and-the-social-order",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-11T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Thursday 11 February 2027 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "With Caroline Crampton, Matthew Sweet and Subhadra Das.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ]
   },
   {
    "id": "talks_cam_darwin-de3802741656",
@@ -6606,7 +6748,7 @@
     "Writing & communication"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-51e2424adaa1",
@@ -6641,7 +6783,36 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-17b152d72ca5",
+   "title": "The Meaning of George Michael",
+   "url": "https://events.bl.uk/events/the-meaning-of-george-michael",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-12T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Friday 12 February 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Bestselling author Sathnam Sanghera on the extraordinary life, and times, of one of Britain’s most beloved musical icons.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Biology, ecology & vets",
+    "Chemistry & materials",
+    "Computing & AI"
+   ],
+   "work_styles": [
+    "Creative production"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "va_young_people-192a16c51419",
@@ -6686,7 +6857,90 @@
     "Creative production",
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-498aa02ade1d",
+   "title": "Mathematics 2.0",
+   "url": "https://www.rigb.org/whats-on/mathematics-20",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-02-13T07:00:00+00:00",
+   "end": "2027-02-13T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Acclaimed mathematician, and Fields medallist, Terence Tao explores what modern mathematics can aim to achieve.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/mathematics-20-theatre-tickets-2004774440318?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Maths",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Maths, data & statistics"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-9dfd71a633da",
+   "title": "Family Fun Day: Time, Space and Everything",
+   "url": "https://www.rigb.org/whats-on/family-fun-day-time-space-and-everything",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-02-13T11:00:00+00:00",
+   "end": "2027-02-13T16:00:00+00:00",
+   "all_day": false,
+   "time_text": "11.00am–4.00pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Join us for a day of activities and science fun linked to the 2026 CHRISTMAS LECTURES®",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "£16 (Standard) / £10 (Concessions) / Ri Members and Patrons FREE",
+   "is_free": false,
+   "price_from": 10.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.com/e/family-fun-day-time-space-and-everything-tickets-2005460862425?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "children",
+    "families"
+   ],
+   "age_text": "Children 12 and under, Families",
+   "topics": [
+    "CHRISTMAS LECTURES",
+    "Family Fun Day",
+    "Physics",
+    "Technology and engineering"
+   ],
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-23463b147f3e",
@@ -6723,7 +6977,31 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-775deb53baa8",
+   "title": "Wodcast: Words on Love",
+   "url": "https://events.bl.uk/events/wodcast-words-on-love",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-14T14:30:00+00:00",
+   "all_day": false,
+   "time_text": "Sunday 14 February 14.30",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Join the Wodcast team and special guests to luxuriate in the language and words of love.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Writing & communication"
+   ]
   },
   {
    "id": "talks_cam_public-92697af5accc",
@@ -6754,7 +7032,31 @@
     "Design & making",
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-6aad1b87e26f",
+   "title": "Queer Fantasy",
+   "url": "https://events.bl.uk/events/queer-fantasy",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-15T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Monday 15 February 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "An evening with Juno Dawson, Tasha Suri and TJ Klune.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Arts & performance"
+   ]
   },
   {
    "id": "tate-71f9dccc778a",
@@ -6782,7 +7084,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-f628165706a5",
@@ -6822,7 +7124,31 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-37a4847b9148",
+   "title": "Delia Smith's Ingredients of Democracy",
+   "url": "https://events.bl.uk/events/delia-smiths-ingredients-of-democracy",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-18T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Thursday 18 February 2027 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "On how ordinary people can create change.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Politics & public service"
+   ]
   },
   {
    "id": "british_library-1f02ce3b1f9b",
@@ -6849,7 +7175,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_darwin-86cdd5af41fb",
@@ -6883,7 +7209,155 @@
     "Research & discovery"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-1c8c8d81a434",
+   "title": "2000 AD at 50",
+   "url": "https://events.bl.uk/events/2000ad-at-50",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-19T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Friday 19 February 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "A special evening to celebrate the anniversary of the UK’s longest running science fiction comic.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Physics & space"
+   ]
+  },
+  {
+   "id": "rigb-22d17f8be1de",
+   "title": "Space weather: Understanding the risks",
+   "url": "https://www.rigb.org/whats-on/space-weather-understanding-risks",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-02-20T07:00:00+00:00",
+   "end": "2027-02-20T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Plasma physicist Tony Arber explains the science of solar weather, and why it's on the National Risk Register",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/space-weather-understanding-the-risks-tickets-2004891826423?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Physics",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Physics & space"
+   ],
+   "work_styles": [
+    "Writing & communication"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-8d750e50286e",
+   "title": "The animal butt compendium: The ABC of zoological rear ends (family)",
+   "url": "https://www.rigb.org/whats-on/animal-butt-compendium-abc-zoological-rear-ends-family",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-02-20T14:30:00+00:00",
+   "end": "2027-02-20T15:45:00+00:00",
+   "all_day": false,
+   "time_text": "2.30pm – 3.45pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Discover bizarre, brilliant and downright unbelievable butts from across nature.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7. Eventbrite booking fees not included.",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/the-animal-butt-compendium-the-abc-of-zoological-rear-ends-family-tickets-2004882695111?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "children",
+    "families"
+   ],
+   "age_text": "Children 12 and under, Families",
+   "topics": [
+    "Biology and the human body",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Biology, ecology & vets"
+   ],
+   "work_styles": [
+    "Research & discovery"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-ce0c34af7de3",
+   "title": "What is reality, really?",
+   "url": "https://www.rigb.org/whats-on/what-reality-really",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-02-22T07:00:00+00:00",
+   "end": "2027-02-22T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Join Geraint F. Lewis as he asks the big questions about the nature of reality.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/what-is-reality-really-theatre-tickets-2004901407079?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Physics",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Physics & space"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-91b9801324a2",
@@ -6907,7 +7381,7 @@
    "careers": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-3f0396d5f1ba",
@@ -6933,7 +7407,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-a4d31743bbbf",
@@ -6973,7 +7447,34 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-2dd5c02d1291",
+   "title": "The Art and Craft of Agatha Christie",
+   "url": "https://events.bl.uk/events/the-art-and-craft-of-agatha-christie",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-25T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Thursday 25 February 2027 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Lifting the curtain on the Queen of Crime.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Writing & communication"
+   ],
+   "work_styles": [
+    "Design & making"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-06c9be47a59d",
@@ -7002,7 +7503,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_darwin-456cd2c324d1",
@@ -7026,7 +7527,79 @@
     "Public lecture"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-5299f8f7ee7e",
+   "title": "Nursing in the AIDS Epidemic: A Story of Courage and Compassion",
+   "url": "https://events.bl.uk/events/nursing-in-the-aids-epidemic-a-story-of-courage",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-26T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Friday 26 February 2027 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Hear the voices of those who cared for people with AIDS and HIV, and explore their legacy for LGBT+ healthcare.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Medicine & health",
+    "Biology, ecology & vets"
+   ],
+   "work_styles": [
+    "Caring & clinical work"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-fedc19553bfe",
+   "title": "Discourse: Rare disease diagnosis in the age of big data",
+   "url": "https://www.rigb.org/whats-on/discourse-rare-disease-diagnosis-age-big-data",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-02-26T19:20:00+00:00",
+   "end": "2027-02-26T20:45:00+00:00",
+   "all_day": false,
+   "time_text": "7.20pm – 8.45pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Nicola Whiffin explores how just 145 letters of DNA hid a diagnosis for over 100,000 families, and how big data is changing the future of rare disease diagnosis.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £20/£15; Ri Members and Ri Patrons: Free, Livestream audience: 'pay-what-you-can' (minimum £5); Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 5.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/discourse-rare-disease-diagnosis-in-the-age-of-big-data-theatre-tickets-2004903387001?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Biology and the human body",
+    "Discourses"
+   ],
+   "careers": [
+    "Medicine & health",
+    "Computing & AI"
+   ],
+   "work_styles": [
+    "Caring & clinical work",
+    "Data & quantitative analysis"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-7eaa49ea250d",
@@ -7055,7 +7628,47 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-839655a02db5",
+   "title": "Minute six: The truth behind emergency response",
+   "url": "https://www.rigb.org/whats-on/minute-six-truth-behind-emergency-response",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-02-27T19:00:00+00:00",
+   "end": "2027-02-27T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Doctor, major-incident specialist, and former Christmas Lecturer Kevin Fong presents his guide to navigating high-pressure situations.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/minute-six-the-truth-behind-emergency-response-tickets-2005083572942?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Biology and the human body",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Medicine & health",
+    "Psychology & neuroscience"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-a2fc8953df4b",
@@ -7096,7 +7709,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-324147aa1cd3",
@@ -7126,7 +7739,32 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-d2bc6a04e09d",
+   "title": "Agatha Christie and Archaeology",
+   "url": "https://events.bl.uk/events/agatha-christie-and-archaeology",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-03-01T14:00:00+00:00",
+   "all_day": false,
+   "time_text": "Monday 1 March 2027 14.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Find out about the importance of archaeology in Agatha Christie’s life and works.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Biology, ecology & vets",
+    "History & archaeology"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_public-d0a444f55407",
@@ -7156,7 +7794,99 @@
    "work_styles": [
     "Data & quantitative analysis"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-6dfce61cae93",
+   "title": "Grace Nichols: A Celebration",
+   "url": "https://events.bl.uk/events/grace-nichols-a-celebration",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-03-01T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Monday 1 March 2027 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "A celebration of the RSL Pioneer Prize winner, with special guests.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ]
+  },
+  {
+   "id": "rigb-555a13f28b5a",
+   "title": "The man who broke reality: Niels Bohr and the making of 20th-century physics",
+   "url": "https://www.rigb.org/whats-on/man-who-broke-reality-niels-bohr-and-making-20th-century-physics",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-01T19:00:00+00:00",
+   "end": "2027-03-01T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Philip Ball explores how we interpret quantum mechanics, uncovering the story of one of its lesser talked about heroes.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/the-man-who-broke-reality-niels-bohr-and-20th-century-physics-theatre-tickets-2005085164703?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Talks and shows"
+   ],
+   "careers": [
+    "Physics & space"
+   ],
+   "work_styles": [
+    "Design & making",
+    "Writing & communication"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-ba3da7986afd",
+   "title": "Ruth Prawer Jhabvala: A Centenary Celebration",
+   "url": "https://events.bl.uk/events/ruth-prawer-jhabvala-a-centenary-celebration",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-03-01T19:15:00+00:00",
+   "all_day": false,
+   "time_text": "Monday 1 March 2027 19.15",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Celebrate Ruth Prawer Jhabvala’s centenary through her rediscovered stories and literary legacy.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Writing & communication"
+   ]
   },
   {
    "id": "royal_society-6187856f2014",
@@ -7186,7 +7916,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "wellcome-c5ee5ff7c86a",
@@ -7217,7 +7947,33 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-fcca2c666803",
+   "title": "A Lethal Dose of Christie",
+   "url": "https://events.bl.uk/events/a-lethal-dose-of-christie",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-03-04T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Thursday 4 March 2027 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Poisons, Potions and Murder Most Botanical.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Medicine & health",
+    "Chemistry & materials",
+    "Biology, ecology & vets"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_darwin-fd29aedb6fcf",
@@ -7253,7 +8009,33 @@
     "Working with people"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-03fffab2bb11",
+   "title": "Amartya Sen on the Cement of Humanity",
+   "url": "https://events.bl.uk/events/amartya-sen-on-the-cement-of-humanity",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-03-05T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Friday 5 March 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "The Wollstonecraft Society Lecture on Human Rights.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-eb258c5d3a6e",
@@ -7277,7 +8059,94 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-f49d378fa1a1",
+   "title": "Hunting the Higgs (family)",
+   "url": "https://www.rigb.org/whats-on/hunting-higgs-family",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-06T14:30:00+00:00",
+   "end": "2027-03-06T15:45:00+00:00",
+   "all_day": false,
+   "time_text": "2.30pm – 3.45pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Can you uncover the Higgs Boson in this explosive interactive science adventure?",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7. Eventbrite booking fees not included.",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/hunting-the-higgs-family-tickets-2005087796575?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "children",
+    "families",
+    "teens"
+   ],
+   "age_text": "Children 12 and under, Families, Young people 13+",
+   "topics": [
+    "Talks and shows"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ]
+  },
+  {
+   "id": "rigb-539593403d64",
+   "title": "Life lessons from game theory",
+   "url": "https://www.rigb.org/whats-on/life-lessons-game-theory",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-06T19:00:00+00:00",
+   "end": "2027-03-06T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Mike Wooldridge returns to the Ri to explain how game theory can impact decision making in every aspect of life.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/life-lessons-from-game-theory-tickets-2005087086451?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Maths",
+    "Talks and shows",
+    "Technology and engineering"
+   ],
+   "careers": [
+    "Maths, data & statistics",
+    "Computing & AI"
+   ],
+   "work_styles": [
+    "Design & making",
+    "Writing & communication"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-004cb8535a75",
@@ -7306,7 +8175,91 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-3ddb07b096a3",
+   "title": "The challenge of the largest structures in the Universe",
+   "url": "https://www.rigb.org/whats-on/challenge-largest-structures-universe",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-08T19:00:00+00:00",
+   "end": "2027-03-08T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Cosmologist Alexia Lopez explores whether her headline grabbing discoveries of the Giant Arc and Big Ring have the power to challenge our understanding of cosmology.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/the-challenge-of-the-largest-structures-in-the-universe-theatre-tickets-2005090076394?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Physics",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Physics & space"
+   ],
+   "work_styles": [
+    "Research & discovery"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-2ee7d73f5379",
+   "title": "The trouble with classifying people",
+   "url": "https://www.rigb.org/whats-on/trouble-classifying-people",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-09T19:00:00+00:00",
+   "end": "2027-03-09T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Scientists regularly sort people by race, ethnicity, sex and gender when they carry out research studies, but what does this really mean for those being categorised?",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/the-trouble-with-classifying-people-tickets-2005265963477?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Biology and the human body",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Psychology & neuroscience"
+   ],
+   "work_styles": [
+    "Research & discovery"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-fce849194b43",
@@ -7338,7 +8291,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "photographers_gallery-8f312a74069d",
@@ -7373,7 +8326,33 @@
     "Creative production",
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-7593d956ff6d",
+   "title": "The Poetry Hour: the Poetry of W.B. Yeats",
+   "url": "https://events.bl.uk/events/the-poetry-hour-the-poetry-of-w-b-yeats",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-03-11T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Thursday 11 March 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "The Josephine Hart Poetry Hour celebrates the great Irish poet.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "last_seen": "2026-12-02T02:22:28.721109+00:00",
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ]
   },
   {
    "id": "talks_cam_darwin-0899cc4aa7d0",
@@ -7404,7 +8383,87 @@
     "Fieldwork & outdoors"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-1e6fefb964fb",
+   "title": "WiFi Wars Debug XXIII",
+   "url": "https://www.rigb.org/whats-on/wifi-wars-debug-xxiii",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-12T19:00:00+00:00",
+   "end": "2027-03-12T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Interactive-comedy-gameshow WiFi Wars returns with more technical wizardry. Bring your phone and join the fun!",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.com/e/2005411405498?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults",
+    "families",
+    "teens"
+   ],
+   "age_text": "Adults, Families, Young people 13+",
+   "topics": [
+    "Talks and shows",
+    "Technology and engineering"
+   ],
+   "careers": [
+    "Computing & AI"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-28381cedab38",
+   "title": "The Mathematics Too Big for Human Minds",
+   "url": "https://www.rigb.org/whats-on/mathematics-too-big-human-minds",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-13T19:00:00+00:00",
+   "end": "2027-03-13T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Has our usage of mathematics overtaken our understanding? Steven Strogatz and Alex Townsend ask whether we really know what's going on in the maths running our lives.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/the-mathematics-too-big-for-human-minds-tickets-2005268636472?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Maths",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Maths, data & statistics"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_public-ea6b4b0ea5b0",
@@ -7434,7 +8493,50 @@
     "Fieldwork & outdoors",
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-2e02db61b825",
+   "title": "Metals that matter: The secret superstars shaping our future",
+   "url": "https://www.rigb.org/whats-on/metals-matter-secret-superstars-shaping-our-future",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-15T19:00:00+00:00",
+   "end": "2027-03-15T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Discover the world of platinum group metals, as Liz Rowsell explores the chemistry behind some of the most important processes taking place today.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.com/e/2005274342539?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Chemistry",
+    "Talks and shows",
+    "Technology and engineering"
+   ],
+   "careers": [
+    "Chemistry & materials"
+   ],
+   "work_styles": [
+    "Research & discovery"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-f6f2dd72e998",
@@ -7443,7 +8545,7 @@
    "source": "tate",
    "source_name": "Tate (London)",
    "start": "2027-03-16T00:00:00+00:00",
-   "end": "2027-06-08T00:00:00+01:00",
+   "end": "2027-06-15T00:00:00+01:00",
    "all_day": true,
    "ongoing": true,
    "anytime": false,
@@ -7460,7 +8562,34 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-fa24ee793d6b",
+   "title": "Japanese Writers in Conversation",
+   "url": "https://events.bl.uk/events/japanese-writers-in-conversation",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-03-16T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "Tuesday 16 March 19.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "An evening with some of the most exciting names in contemporary Japanese fiction.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Arts & performance"
+   ],
+   "work_styles": [
+    "Writing & communication"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-72e7bcab6c94",
@@ -7487,7 +8616,7 @@
     "Chemistry & materials",
     "Physics & space"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-3f41fff4695c",
@@ -7511,7 +8640,124 @@
    "careers": [
     "History & archaeology"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-d03a458f7ea1",
+   "title": "Discourse: Quantum entanglement and the mystery of high-temperature superconductivity",
+   "url": "https://www.rigb.org/whats-on/discourse-quantum-entanglement-and-mystery-high-temperature-superconductivity",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-19T19:20:00+00:00",
+   "end": "2027-03-19T20:45:00+00:00",
+   "all_day": false,
+   "time_text": "7.20pm – 8.45pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Influential condensed matter physicist Subir Sachdev explores how quantum entanglement could solve one of the most enduring mysteries in physics.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £20/£15; Ri Members and Ri Patrons: Free, Livestream audience: 'pay-what-you-can' (minimum £5); Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 5.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/discourse-quantum-entanglement-and-superconductivity-theatre-tickets-2004775793365?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Discourses",
+    "Physics"
+   ],
+   "careers": [
+    "Physics & space"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-1191431b1b90",
+   "title": "The Maths, The Myths, The Legends (Family)",
+   "url": "https://www.rigb.org/whats-on/maths-myths-legends-family",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-20T14:00:00+00:00",
+   "end": "2027-03-20T15:15:00+00:00",
+   "all_day": false,
+   "time_text": "2.00pm – 3.15pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Sums of Anarchy bring maths to life with astonishing curiosities, tricks and tales.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7. Eventbrite booking fees not included.",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/the-maths-the-myths-the-legends-family-tickets-2004776993956?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "children",
+    "families"
+   ],
+   "age_text": "Children 12 and under, Families",
+   "topics": [
+    "Maths",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Maths, data & statistics"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-b35822cab545",
+   "title": "Pterosaurs: Above the heads of the dinosaurs",
+   "url": "https://www.rigb.org/whats-on/pterosaurs-above-heads-dinosaurs",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-20T19:00:00+00:00",
+   "end": "2027-03-20T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Palaeontologist David Hone shines a light on pterosaurs, one of the most incredible extinct groups to have existed.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/pterosaurs-above-the-heads-of-the-dinosaurs-tickets-2004777701071?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Talks and shows"
+   ],
+   "careers": [
+    "Biology, ecology & vets"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-fa22733ab3ad",
@@ -7538,7 +8784,46 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-7f74c6045f9d",
+   "title": "Beyond forgetting: How dementia changes the conscious mind",
+   "url": "https://www.rigb.org/whats-on/beyond-forgetting-how-dementia-changes-conscious-mind",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-03-22T19:00:00+00:00",
+   "end": "2027-03-22T20:30:00+00:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "What might a brain disease be able to tell us about the nature of consciousness?",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/beyond-forgetting-how-dementia-changes-the-conscious-mind-tickets-2005462083076?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Talks and shows"
+   ],
+   "careers": [
+    "Medicine & health",
+    "Psychology & neuroscience"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-513bf4cb0bc2",
@@ -7564,7 +8849,206 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-1afe9dc90467",
+   "title": "Lunchtime Lecture: 'One Hour With Thee' – Christie and Music",
+   "url": "https://events.bl.uk/events/lunchtime-lecture-one-hour-with-thee",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-04-05T12:30:00+01:00",
+   "all_day": false,
+   "time_text": "Monday 5 April 2027 12.30",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Exploring an original score composed by Agatha Christie.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "work_styles": [
+    "Creative production"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-619da6beea70",
+   "title": "Family Fun Day: Food Explorers",
+   "url": "https://www.rigb.org/whats-on/family-fun-day-food-explorers",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-04-10T11:00:00+01:00",
+   "end": "2027-04-10T16:00:00+01:00",
+   "all_day": false,
+   "time_text": "11.00am–4.00pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Taste, test, and explore the fascinating science behind every bite.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "£16 (Standard) / £10 (Concessions) / Ri Members and Patrons FREE",
+   "is_free": false,
+   "price_from": 10.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.com/e/family-fun-day-food-explorers-tickets-2005463220478?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "children",
+    "families"
+   ],
+   "age_text": "Children 12 and under, Families",
+   "topics": [
+    "Biology and the human body",
+    "Chemistry",
+    "Family Fun Day"
+   ],
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-f74b5282fe17",
+   "title": "The secrets of our DNA",
+   "url": "https://www.rigb.org/whats-on/secrets-our-dna",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-04-10T19:00:00+01:00",
+   "end": "2027-04-10T20:30:00+01:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Using the latest research, Turi King reveals how DNA molds our world, connects us all, and asks if it shapes our destiny.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/the-secrets-of-our-dna-theatre-tickets-2005463855377?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Biology and the human body",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Biology, ecology & vets"
+   ],
+   "work_styles": [
+    "Research & discovery"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-baa9c1dc78d5",
+   "title": "How to build a Universe",
+   "url": "https://www.rigb.org/whats-on/how-build-universe",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-04-12T19:20:00+01:00",
+   "end": "2027-04-12T20:30:00+01:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Cosmologist Katie Mack reveals how our modern understanding of fundamental physics connects to the actual world, and the structure of the cosmos.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/how-to-build-a-universe-theatre-tickets-2005075413537?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Physics",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Physics & space"
+   ],
+   "work_styles": [
+    "Design & making"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-e34e8c38516d",
+   "title": "Animal dissection live 2027",
+   "url": "https://www.rigb.org/whats-on/animal-dissection-live-2027",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-04-17T13:00:00+01:00",
+   "end": "2027-04-17T17:00:00+01:00",
+   "all_day": false,
+   "time_text": "1.00pm – 5.00pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Ben Garrod and Jess French return with their hugely anticipated live animal dissection across a full afternoon.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Livestream audience: pay what you can; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/copy-of-animal-dissection-live-theatre-tickets-2005078508795?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Biology and the human body",
+    "Natural world",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Biology, ecology & vets"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-d6bb2e5a242d",
@@ -7592,7 +9076,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-570f0f0d3cec",
@@ -7618,7 +9102,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-a05e4b1698f0",
@@ -7644,7 +9128,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-35cc7b8908ef",
@@ -7670,7 +9154,80 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-55ea7db5b8bf",
+   "title": "What we may never know: Secrets of the cosmos",
+   "url": "https://www.rigb.org/whats-on/what-we-may-never-know-secrets-cosmos",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-04-26T07:00:00+01:00",
+   "end": "2027-04-26T20:30:00+01:00",
+   "all_day": false,
+   "time_text": "7.00pm – 8.30pm",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Join acclaimed scientist Martin Rees , in conversation at the Royal Institution, as he gives a unique perspective on the story of scientific debate and consensus.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": false,
+   "price_text": "Theatre audience: £16/£10, Ri Members or Ri Patrons: £7; Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 7.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/what-we-may-never-know-secrets-of-the-cosmos-tickets-2005477030785?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Physics",
+    "Talks and shows"
+   ],
+   "careers": [
+    "Physics & space"
+   ],
+   "work_styles": [
+    "Argument & advocacy"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-e0f6836c63e3",
+   "title": "Lunchtime Lecture: The Agatha Christie exhibition design special",
+   "url": "https://events.bl.uk/events/lunchtime-lecture-the-agatha-christie-exhibition-design-special",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-04-26T12:30:00+01:00",
+   "all_day": false,
+   "time_text": "Monday 26 April 2027 12.30",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "A behind-the-scenes exploration.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Design, making & architecture"
+   ],
+   "work_styles": [
+    "Creative production",
+    "Design & making"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "royal_society-5063fa0dee6e",
@@ -7700,7 +9257,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "talks_cam_public-ed54bea9dc6d",
@@ -7721,7 +9278,80 @@
    "topics": [
     "Public lecture"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "rigb-9ee74400087d",
+   "title": "Discourse: Molecular machines: The art of building small",
+   "url": "https://www.rigb.org/whats-on/discourse-molecular-machines-art-building-small",
+   "source": "rigb",
+   "source_name": "Royal Institution",
+   "start": "2027-04-30T19:20:00+01:00",
+   "end": "2027-04-30T20:45:00+01:00",
+   "all_day": false,
+   "time_text": "7.20pm – 8.45pm BST/ GMT",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Recipient of the 2016 Nobel Prize in Chemistry, Ben Feringa , dives into the nanoscale world of artifical molecular motors.",
+   "venue_name": "The Royal Institution, 21 Albemarle Street",
+   "city": "London",
+   "lat": 51.509,
+   "lon": -0.1422,
+   "online": true,
+   "price_text": "Theatre audience: £20/£15; Ri Members and Ri Patrons: Free, Livestream audience: 'pay-what-you-can' (minimum £5); Eventbrite booking fee not included",
+   "is_free": false,
+   "price_from": 5.0,
+   "currency": "GBP",
+   "booking_url": "https://www.eventbrite.co.uk/e/discourse-molecular-machines-the-art-of-building-small-theatre-tickets-2005464084061?aff=oddtdtcreator",
+   "booking": "required",
+   "audiences": [
+    "adults"
+   ],
+   "age_text": "Adults",
+   "topics": [
+    "Biology and the human body",
+    "Discourses",
+    "Technology and engineering"
+   ],
+   "careers": [
+    "Chemistry & materials"
+   ],
+   "work_styles": [
+    "Design & making"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
+  },
+  {
+   "id": "british_library-de1bd28fe353",
+   "title": "Lunchtime Lecture: The Case of the Mysterious Easter Eggs",
+   "url": "https://events.bl.uk/events/lunchtime-lecture-the-case-of-the-mysterious-easter-eggs",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-05-10T12:30:00+01:00",
+   "all_day": false,
+   "time_text": "Monday 10 May 2027 12.30",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Meet the curator for an 'Easter Egg' and games special.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Computing & AI"
+   ],
+   "work_styles": [
+    "Writing & communication"
+   ],
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "royal_society-4de12f1a8b7b",
@@ -7751,7 +9381,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-4762cf7fcdca",
@@ -7777,7 +9407,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-88fb483741ce",
@@ -7803,7 +9433,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "royal_society-6b5cf085600b",
@@ -7831,7 +9461,7 @@
    "careers": [
     "Environment & climate"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-ace7e75d0567",
@@ -7857,7 +9487,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-b2c11aa2c15b",
@@ -7883,7 +9513,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-9b33d394a166",
@@ -7909,7 +9539,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "british_library-386dcb2154a6",
@@ -7938,7 +9568,7 @@
     "Creative production",
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-5cd0b95dfbf8",
@@ -7964,7 +9594,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "royal_society-b88e9239ecae",
@@ -7994,7 +9624,7 @@
     "Physics & space",
     "Chemistry & materials"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "cam_museums-0dca29efb10b",
@@ -8031,7 +9661,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "royal_society-768b093e7ad9",
@@ -8056,7 +9686,7 @@
    "topics": [
     "Research science"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-1cc667f103fc",
@@ -8082,7 +9712,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   },
   {
    "id": "tate-b9c050b24b73",
@@ -8108,13 +9738,13 @@
    "careers": [
     "History & archaeology"
    ],
-   "last_seen": "2026-11-30T19:07:58.655817+00:00"
+   "last_seen": "2026-12-02T02:22:28.721109+00:00"
   }
  ],
  "build_warnings": [
   "cam_engineering_outreach: the page no longer mentions 'utreach'",
+  "talks_cam_csar: returned 0 events, last good count was 1",
   "ica: returned 0 events, last good count was 1",
-  "estorick: ReadTimeout: HTTPSConnectionPool(host='www.estorickcollection.com', port=443): Read timed out. (read timeout=30)",
   "british_museum: HTTPError: 403 Client Error: Forbidden for url: https://www.britishmuseum.org/exhibitions-events"
  ]
 }

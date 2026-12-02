@@ -392,6 +392,15 @@
    "prompt_version": 6,
    "title": "Museum Shop Sunday 2026"
   },
+  "0b315860025915de": {
+   "at": "2026-12-02T02:27:09+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Animal dissection live 2027"
+  },
   "0b3acc30cc24c758": {
    "at": "2026-09-22T09:54:51+00:00",
    "labels": [
@@ -517,6 +526,24 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Yugoslavism and its migrations: new directions in Yugoslav studies"
+  },
+  "0f92c91f9317b4bd": {
+   "at": "2026-12-02T02:25:02+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Special Event: NINAGAWA Mika – book signing"
+  },
+  "0fa4a49320b7d52c": {
+   "at": "2026-12-02T02:25:50+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Space weather: Understanding the risks"
   },
   "10d880396dd6a519": {
    "at": "2026-10-23T11:42:16+00:00",
@@ -770,6 +797,15 @@
    "prompt_version": 6,
    "title": "Family Activity in Autumn"
   },
+  "1b4f6f40a77ab771": {
+   "at": "2026-12-02T02:27:12+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "What we may never know: Secrets of the cosmos"
+  },
   "1b7475cfc7143dbb": {
    "at": "2026-10-29T13:04:01+00:00",
    "labels": [
@@ -832,6 +868,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Tenderness and Rage"
+  },
+  "1ea40b3351825679": {
+   "at": "2026-12-02T02:26:33+00:00",
+   "labels": [
+    "Psychology & neuroscience"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The trouble with classifying people"
   },
   "1f10942247b4fb9d": {
    "at": "2026-09-22T09:51:43+00:00",
@@ -973,6 +1018,15 @@
    "prompt_version": 6,
    "title": "Polar Stories"
   },
+  "240392f7dcf7fc16": {
+   "at": "2026-12-02T02:26:44+00:00",
+   "labels": [
+    "Chemistry & materials"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Metals that matter: The secret superstars shaping our future"
+  },
   "246a2128934c62ee": {
    "at": "2026-09-22T09:56:56+00:00",
    "labels": [
@@ -1013,6 +1067,15 @@
    "prompt_version": 6,
    "title": "Illustration Scavenger Hunt with Isabel Greenberg"
   },
+  "258649b7a4fe081d": {
+   "at": "2026-12-02T02:26:14+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The man who broke reality: Niels Bohr and the making of 20th-century physics"
+  },
   "25d2770f559816c3": {
    "at": "2026-09-22T09:52:29+00:00",
    "labels": [],
@@ -1046,6 +1109,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Old Bailey public galleries (Central Criminal Court)"
+  },
+  "2811a4b09029c3ca": {
+   "at": "2026-12-02T02:25:17+00:00",
+   "labels": [
+    "Design, making & architecture",
+    "Film, animation & media",
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Lunchtime Lecture: Meet the Christie Curators"
   },
   "29b1479faaf90b70": {
    "at": "2026-09-24T11:48:23+00:00",
@@ -1147,6 +1221,15 @@
    "prompt_version": 6,
    "title": "Holiday workshops: Electrical and electronic control (Year 7, 8 and 9)"
   },
+  "2d2791b59fcc7eae": {
+   "at": "2026-12-02T02:25:45+00:00",
+   "labels": [
+    "Politics & public service"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Delia Smith's Ingredients of Democracy"
+  },
   "2d85e1b45ff76320": {
    "at": "2026-10-30T12:55:28+00:00",
    "labels": [],
@@ -1181,6 +1264,15 @@
    "prompt_version": 6,
    "title": "Holiday workshops: Data, Sensors and the Sky (Year 7 - 9)"
   },
+  "2f5aec2c2d9bfa0f": {
+   "at": "2026-12-02T02:25:44+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Queer Fantasy"
+  },
   "2fc5a40a28d16991": {
    "at": "2026-09-22T09:53:24+00:00",
    "labels": [
@@ -1189,6 +1281,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Fungi Field Day 2026"
+  },
+  "301782781106a8e0": {
+   "at": "2026-12-02T02:25:42+00:00",
+   "labels": [
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Wodcast: Words on Love"
   },
   "304814560a0f52ab": {
    "at": "2026-10-23T11:42:01+00:00",
@@ -1635,6 +1736,16 @@
    "prompt_version": 6,
    "title": "The Life Scientific: Chris Packham"
   },
+  "3fb7f20b37c9adbf": {
+   "at": "2026-12-02T02:26:28+00:00",
+   "labels": [
+    "Maths, data & statistics",
+    "Computing & AI"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Life lessons from game theory"
+  },
   "3fd86cb319e6bfce": {
    "at": "2026-09-22T09:52:10+00:00",
    "labels": [
@@ -1973,6 +2084,17 @@
    "prompt_version": 6,
    "title": "Top Ten Christie Killings... In Reverse Order"
   },
+  "4ffc341bc7feedac": {
+   "at": "2026-12-02T02:25:05+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "A celebration of women in science (Online only)"
+  },
   "50100546e59d79d1": {
    "at": "2026-09-22T09:55:47+00:00",
    "labels": [
@@ -2006,6 +2128,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Korea"
+  },
+  "510b206dedb7b2bb": {
+   "at": "2026-12-02T02:25:00+00:00",
+   "labels": [
+    "Finance & economics"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Is Bitcoin the way to a better money? Is gold?"
   },
   "5157b68a026dd2e6": {
    "at": "2026-10-22T11:59:21+00:00",
@@ -2209,6 +2340,15 @@
    "prompt_version": 6,
    "title": "Teachers' Session | Reworking Photographs by Hand"
   },
+  "57a2eeb8d649eecb": {
+   "at": "2026-12-02T02:26:46+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Japanese Writers in Conversation"
+  },
   "57c55f40f09034c9": {
    "at": "2026-11-25T17:17:10+00:00",
    "labels": [
@@ -2331,6 +2471,17 @@
    "prompt_version": 6,
    "title": "Old Bailey public galleries (Central Criminal Court)"
   },
+  "5b03416793b28245": {
+   "at": "2026-12-02T02:25:31+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "At Home with Agatha: Servants and the Social Order"
+  },
   "5b4be8fd424dca7d": {
    "at": "2026-09-22T09:52:44+00:00",
    "labels": [
@@ -2424,6 +2575,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Milner Prize Lecture: Highlights from 40 years of complexity theory"
+  },
+  "5e35bbe7fa5036c8": {
+   "at": "2026-12-02T02:27:02+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Family Fun Day: Food Explorers"
   },
   "5e862556e6db6d86": {
    "at": "2026-10-22T08:30:02+00:00",
@@ -2533,6 +2695,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Discourse: Physics and philosophy: On the equality of all things"
+  },
+  "62fe6a6edc5ba806": {
+   "at": "2026-12-02T02:25:48+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "2000 AD at 50"
   },
   "63384ccdd2459a3a": {
    "at": "2026-11-16T15:44:18+00:00",
@@ -2667,6 +2838,15 @@
    "prompt_version": 6,
    "title": "The Magic of Magnetism - Professor Russell Cowburn, University of Cambridge"
   },
+  "68751070cfab456a": {
+   "at": "2026-12-02T02:26:41+00:00",
+   "labels": [
+    "Maths, data & statistics"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The Mathematics Too Big for Human Minds"
+  },
   "69e4c77a5212b8ef": {
    "at": "2026-11-05T14:42:07+00:00",
    "labels": [
@@ -2712,6 +2892,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "In Conversation: Sunil Gupta and Charan Singh"
+  },
+  "6bd86efe123dfd94": {
+   "at": "2026-12-02T02:25:34+00:00",
+   "labels": [
+    "Biology, ecology & vets",
+    "Chemistry & materials",
+    "Computing & AI"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The Meaning of George Michael"
   },
   "6bfe2693a594f4bd": {
    "at": "2026-11-12T15:14:45+00:00",
@@ -3039,6 +3230,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "The Art of Deception"
+  },
+  "77adfd27c3b6d621": {
+   "at": "2026-12-02T02:25:08+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Bees: The science of big agriculture (online only)"
   },
   "78b52ebcd8ebdf43": {
    "at": "2026-10-22T11:56:08+00:00",
@@ -3405,6 +3605,15 @@
    "prompt_version": 6,
    "title": "Agatha Christie: In your local library"
   },
+  "871760768ff1a615": {
+   "at": "2026-12-02T02:27:05+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The secrets of our DNA"
+  },
   "872a8ccc3d130677": {
    "at": "2026-09-22T09:55:20+00:00",
    "labels": [
@@ -3547,6 +3756,15 @@
    "prompt_version": 6,
    "title": "No Provenance - An Artist Project"
   },
+  "8cafcf26678d762e": {
+   "at": "2026-12-02T02:26:51+00:00",
+   "labels": [
+    "Maths, data & statistics"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The Maths, The Myths, The Legends (Family)"
+  },
   "8d75a7f5962cf218": {
    "at": "2026-11-23T18:06:42+00:00",
    "labels": [
@@ -3660,6 +3878,13 @@
    "prompt_version": 6,
    "title": "ShRiek: The spooky science of the paranormal"
   },
+  "90dfb095124ffff1": {
+   "at": "2026-12-02T02:24:58+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "LSE Christmas Concert 2026"
+  },
   "911fbba3462ed71f": {
    "at": "2026-09-22T09:51:29+00:00",
    "labels": [
@@ -3668,6 +3893,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "The Operating Theatre: 250 Years of Surgery in Hospitals"
+  },
+  "912d0d26b3f88cd9": {
+   "at": "2026-12-02T02:25:40+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Family Fun Day: Time, Space and Everything"
   },
   "9190d5413a89a717": {
    "at": "2026-11-05T14:41:52+00:00",
@@ -3741,6 +3977,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Family Under 5s Workshop: The Birds of Christmas"
+  },
+  "953c95b07db4ab53": {
+   "at": "2026-12-02T02:25:25+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The Freedom to Read: Why Libraries Matter to Democracy"
   },
   "9638327acadcad71": {
    "at": "2026-10-22T08:30:30+00:00",
@@ -3833,6 +4080,15 @@
    "prompt_version": 6,
    "title": "Skeleton Science"
   },
+  "987e394a7147bb2a": {
+   "at": "2026-12-02T02:25:52+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The animal butt compendium: The ABC of zoological rear ends (family)"
+  },
   "98a98174e8ad864e": {
    "at": "2026-10-29T13:03:35+00:00",
    "labels": [
@@ -3851,6 +4107,26 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Michael Faraday Prize Lecture: Life in the fast lane — What the past tells us about evolution under pressure"
+  },
+  "98faa64beb3947b7": {
+   "at": "2026-12-02T02:26:59+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Lunchtime Lecture: 'One Hour With Thee' – Christie and Music"
+  },
+  "99484fcc4dee0e67": {
+   "at": "2026-12-02T02:26:48+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Discourse: Quantum entanglement and the mystery of high-temperature superconductivity"
   },
   "99505f62ebdf6f59": {
    "at": "2026-10-27T12:14:41+00:00",
@@ -3964,6 +4240,17 @@
    "prompt_version": 6,
    "title": "LGBT+ History Month Study Day"
   },
+  "9e3b87ea5fabadd7": {
+   "at": "2026-12-02T02:25:20+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "An introduction to metaphysics 2027 (Short course)"
+  },
   "9e4b98777c2fe522": {
    "at": "2026-09-22T09:51:51+00:00",
    "labels": [
@@ -3991,6 +4278,17 @@
    "prompt_version": 6,
    "title": "The conservative tradition in sociological thought"
   },
+  "9ee291d790086a9c": {
+   "at": "2026-12-02T02:26:23+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Amartya Sen on the Cement of Humanity"
+  },
   "9ef32bd3f8ace6fd": {
    "at": "2026-11-26T16:54:53+00:00",
    "labels": [
@@ -4000,6 +4298,15 @@
    "prompt_version": 6,
    "title": "NINAGAWA Mika: Book signing and meet & greet"
   },
+  "a0536826f306dee9": {
+   "at": "2026-12-02T02:25:56+00:00",
+   "labels": [
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The Art and Craft of Agatha Christie"
+  },
   "a0912ef4ef7ec4a7": {
    "at": "2026-10-23T11:43:08+00:00",
    "labels": [
@@ -4008,6 +4315,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "BSL Exhibition Tour | William Eggleston: All that goes unnoticed"
+  },
+  "a096f30be634933e": {
+   "at": "2026-12-02T02:25:36+00:00",
+   "labels": [
+    "Maths, data & statistics"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Mathematics 2.0"
   },
   "a09e155a34de9d16": {
    "at": "2026-11-16T15:44:26+00:00",
@@ -4217,6 +4533,15 @@
    "prompt_version": 6,
    "title": "Audio Described Tours of 'Tenderness and Rage'"
   },
+  "a906155d92fddc63": {
+   "at": "2026-12-02T02:27:14+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Lunchtime Lecture: The Agatha Christie exhibition design special"
+  },
   "a929ca0db6cfe189": {
    "at": "2026-10-22T08:30:27+00:00",
    "labels": [
@@ -4363,6 +4688,15 @@
    "prompt_version": 6,
    "title": "Speed Mentoring: Business Rooted in Community"
   },
+  "ad4e6d1a6a0ff952": {
+   "at": "2026-12-02T02:25:27+00:00",
+   "labels": [
+    "Film, animation & media"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Lunchtime Lecture: Christie's Photography"
+  },
   "ad7afa40ecce25cf": {
    "at": "2026-10-22T08:31:18+00:00",
    "labels": [
@@ -4436,6 +4770,17 @@
    "prompt_version": 6,
    "title": "Group  Mentorship Sessions"
   },
+  "afe1f2cc5ff9e747": {
+   "at": "2026-12-02T02:25:11+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Michael Wood on King Æthelstan"
+  },
   "afe266e70585a80a": {
    "at": "2026-09-22T09:53:51+00:00",
    "labels": [
@@ -4485,6 +4830,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Upstart Portfolio Clinic V&A South Kensington"
+  },
+  "b0feba3c39830486": {
+   "at": "2026-12-02T02:26:16+00:00",
+   "labels": [
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Ruth Prawer Jhabvala: A Centenary Celebration"
   },
   "b12bd7b61e13a27e": {
    "at": "2026-10-23T11:43:38+00:00",
@@ -4600,6 +4954,16 @@
    "prompt_version": 6,
    "title": "Tech sovereignty, security and democracy: a conversation with Henna Virkkunen"
   },
+  "b4584240664b1a97": {
+   "at": "2026-12-02T02:26:03+00:00",
+   "labels": [
+    "Medicine & health",
+    "Computing & AI"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Discourse: Rare disease diagnosis in the age of big data"
+  },
   "b46244a198830254": {
    "at": "2026-09-22T09:53:48+00:00",
    "labels": [
@@ -4682,6 +5046,15 @@
    "prompt_version": 6,
    "title": "Fungi Field Day"
   },
+  "b6ca6cdc94858d2e": {
+   "at": "2026-12-02T02:27:07+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "How to build a Universe"
+  },
   "b758a3f3ddbcdfb6": {
    "at": "2026-09-22T09:53:13+00:00",
    "labels": [
@@ -4754,6 +5127,16 @@
    "prompt_version": 6,
    "title": "From Darwin to Dodos - guided tour of the Museum"
   },
+  "ba0c4daaaa4fa074": {
+   "at": "2026-12-02T02:26:06+00:00",
+   "labels": [
+    "Medicine & health",
+    "Psychology & neuroscience"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Minute six: The truth behind emergency response"
+  },
   "ba7fa44227dc9623": {
    "at": "2026-09-24T11:48:28+00:00",
    "labels": [
@@ -4763,6 +5146,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Holiday Workshops- Atoms, Energy, and the Future (Years 10 - 13)"
+  },
+  "bac2ccdf1b15d2f8": {
+   "at": "2026-12-02T02:26:36+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The Poetry Hour: the Poetry of W.B. Yeats"
   },
   "bb2a314dd3afa2bf": {
    "at": "2026-09-22T09:52:03+00:00",
@@ -5067,6 +5461,15 @@
    "prompt_version": 6,
    "title": "Dynasties in Dialogue: The Tang, the Qing, and China Today"
   },
+  "c7eaf1608c993bd8": {
+   "at": "2026-12-02T02:27:16+00:00",
+   "labels": [
+    "Chemistry & materials"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Discourse: Molecular machines: The art of building small"
+  },
   "c80372a953765f49": {
    "at": "2026-09-22T09:54:23+00:00",
    "labels": [
@@ -5103,6 +5506,16 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Monetary clarity in the face of geoeconomic turmoil"
+  },
+  "ca8829a4cb8a2acb": {
+   "at": "2026-12-02T02:26:08+00:00",
+   "labels": [
+    "Biology, ecology & vets",
+    "History & archaeology"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Agatha Christie and Archaeology"
   },
   "cafea14f026d9d37": {
    "at": "2026-10-27T12:14:11+00:00",
@@ -5452,6 +5865,16 @@
    "prompt_version": 6,
    "title": "Neither Maid nor Wife: Pre-Raphaelite Women and the Firm of Morris, Marshall Faulkner & Co."
   },
+  "d4ba7a366ed2ff96": {
+   "at": "2026-12-02T02:26:56+00:00",
+   "labels": [
+    "Medicine & health",
+    "Psychology & neuroscience"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Beyond forgetting: How dementia changes the conscious mind"
+  },
   "d4f04a0a9b2e8af2": {
    "at": "2026-10-23T11:42:40+00:00",
    "labels": [
@@ -5474,6 +5897,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Petar Pejčić (cello) and Nour Ayadi (piano)"
+  },
+  "d62b574ef65da0c7": {
+   "at": "2026-12-02T02:26:20+00:00",
+   "labels": [
+    "Medicine & health",
+    "Chemistry & materials",
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "A Lethal Dose of Christie"
   },
   "d64ce5e6fc60dc4a": {
    "at": "2026-10-29T13:02:57+00:00",
@@ -5550,6 +5984,16 @@
    "prompt_version": 6,
    "title": "The international politics of energy transitions, climate battles, and 21st century power rivalry"
   },
+  "da15f0ea8c467031": {
+   "at": "2026-12-02T02:25:59+00:00",
+   "labels": [
+    "Medicine & health",
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Nursing in the AIDS Epidemic: A Story of Courage and Compassion"
+  },
   "da98d2fca23e3889": {
    "at": "2026-09-22T09:57:13+00:00",
    "labels": [
@@ -5560,6 +6004,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Doctoral Open Day: Contemporary and Digital Collections"
+  },
+  "dafa70a44514507e": {
+   "at": "2026-12-02T02:26:53+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Pterosaurs: Above the heads of the dinosaurs"
   },
   "dc601d533d145320": {
    "at": "2026-09-22T09:51:53+00:00",
@@ -5606,6 +6059,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Holiday workshops: Smart trains and smart tracks (Year 7, 8 and 9)"
+  },
+  "dd97cadb94a2fa2e": {
+   "at": "2026-12-02T02:26:39+00:00",
+   "labels": [
+    "Computing & AI"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "WiFi Wars Debug XXIII"
   },
   "ddbce7fbabe2ef6c": {
    "at": "2026-10-29T13:03:30+00:00",
@@ -5662,6 +6124,13 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Toddlers in the Galleries"
+  },
+  "e05c8accab7d1214": {
+   "at": "2026-12-02T02:25:13+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Listening session: Sounds of Sanlé Sory with TrYb"
   },
   "e1441997f88bf59f": {
    "at": "2026-09-22T09:51:59+00:00",
@@ -5745,6 +6214,24 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "This Must Be the Place: Artists for Whitechapel Gallery"
+  },
+  "e3bcb9f36cb80c42": {
+   "at": "2026-12-02T02:27:19+00:00",
+   "labels": [
+    "Computing & AI"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Lunchtime Lecture: The Case of the Mysterious Easter Eggs"
+  },
+  "e3dc530ef11d33df": {
+   "at": "2026-12-02T02:25:22+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Is time real?"
   },
   "e426530d56db761b": {
    "at": "2026-09-22T09:54:25+00:00",
@@ -5859,6 +6346,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Doctoral Open Day: Music, Sound and Vision"
+  },
+  "e8b30a75c43d24ef": {
+   "at": "2026-12-02T02:26:11+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Grace Nichols: A Celebration"
   },
   "e8b84c5f914f6ae9": {
    "at": "2026-09-22T09:52:08+00:00",
@@ -5989,6 +6487,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Power and the people: a history of British energy since 1810"
+  },
+  "ee79ce11285da781": {
+   "at": "2026-12-02T02:25:54+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "What is reality, really?"
   },
   "ef8f93c1b90454e4": {
    "at": "2026-09-22T09:55:11+00:00",
@@ -6242,6 +6749,15 @@
    "prompt_version": 6,
    "title": "Social Enterprise Day"
   },
+  "f67fff36b9ea50a1": {
+   "at": "2026-12-02T02:26:31+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The challenge of the largest structures in the Universe"
+  },
   "f7024af5f96b155f": {
    "at": "2026-11-10T14:53:18+00:00",
    "labels": [
@@ -6341,6 +6857,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Croonian Prize Lecture: Advances in computational protein design"
+  },
+  "fa34bb17d60f516e": {
+   "at": "2026-12-02T02:26:25+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Hunting the Higgs (family)"
   },
   "fb4284dbff2ec1be": {
    "at": "2026-09-22T09:56:44+00:00",
