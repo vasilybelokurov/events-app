@@ -1877,6 +1877,13 @@
    "prompt_version": 6,
    "title": "Upstart Festival Stitched together with Ksenia Kazintseva V&A South Kensington"
   },
+  "4645d51236fc08a1": {
+   "at": "2026-12-03T07:15:45+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The science of second chances"
+  },
   "466a4594d8c5fa5f": {
    "at": "2026-09-25T11:54:30+00:00",
    "labels": [
@@ -3349,6 +3356,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Frank Bowling: Seeking the Sublime"
+  },
+  "7c781b75ed398747": {
+   "at": "2026-12-03T07:15:59+00:00",
+   "labels": [
+    "Politics & public service"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "G2, G7, G20 or G0? Can the world still cooperate in a geo-economic age? - Dr Gillian Tett, University of Cambridge"
   },
   "7ca1ad2332b92d7f": {
    "at": "2026-10-22T08:31:02+00:00",
@@ -5100,6 +5116,15 @@
    "prompt_version": 6,
    "title": "Declaring independence USA 250"
   },
+  "b93b68e4dffd7c87": {
+   "at": "2026-12-03T07:15:56+00:00",
+   "labels": [
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Family Workshop: Ivy & Bearlock Holmes, The Secret of Wild Weather"
+  },
   "b98acee0f59c3bd0": {
    "at": "2026-09-22T09:52:25+00:00",
    "labels": [
@@ -5249,6 +5274,13 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Spooktacular Family Day"
+  },
+  "bf9e8aecdeab2f19": {
+   "at": "2026-12-03T07:15:48+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Leonore Piano Trio"
   },
   "c09647fbd9ffc173": {
    "at": "2026-10-22T08:29:50+00:00",
@@ -5773,6 +5805,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Making sense of the US midterms 2026"
+  },
+  "d2f1eb43718c3d11": {
+   "at": "2026-12-03T07:15:54+00:00",
+   "labels": [
+    "Medicine & health"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Suture, Scrub & Discover: Explore Careers in Medicine & Surgery"
   },
   "d31e59a97300fcfc": {
    "at": "2026-09-22T09:51:48+00:00",
@@ -6916,6 +6957,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "The challenges to peace and democracy in the Middle East"
+  },
+  "fec1176e2cfdfb57": {
+   "at": "2026-12-03T07:15:51+00:00",
+   "labels": [
+    "Environment & climate"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Climate, nature and prosperity"
   },
   "ff6b1f6cd5f77ee2": {
    "at": "2026-09-22T09:56:23+00:00",
