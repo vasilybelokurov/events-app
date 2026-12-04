@@ -293,6 +293,17 @@
    "prompt_version": 6,
    "title": "the Design Museum"
   },
+  "0886317e11f790ff": {
+   "at": "2026-12-04T14:51:25+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Taster session: Early Modern English Literature, Books That Matter MA"
+  },
   "088b1d913b987d38": {
    "at": "2026-09-22T09:54:07+00:00",
    "labels": [
@@ -868,6 +879,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Tenderness and Rage"
+  },
+  "1e3dea9751dcefe4": {
+   "at": "2026-12-04T14:51:27+00:00",
+   "labels": [
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Whipple Highlights Tour: Astronomy"
   },
   "1ea40b3351825679": {
    "at": "2026-12-02T02:26:33+00:00",
@@ -2355,6 +2375,13 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Japanese Writers in Conversation"
+  },
+  "57b13c42c984c215": {
+   "at": "2026-12-04T14:51:19+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "A lecture by Jonathan Pershing"
   },
   "57c55f40f09034c9": {
    "at": "2026-11-25T17:17:10+00:00",
@@ -3951,6 +3978,15 @@
    "prompt_version": 6,
    "title": "Once Upon An ... Invention"
   },
+  "91d380b0800e020f": {
+   "at": "2026-12-04T14:51:17+00:00",
+   "labels": [
+    "Computing & AI"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Should we worry about the possibility that AI could be conscious?"
+  },
   "928f8759a3ac971c": {
    "at": "2026-11-25T17:15:38+00:00",
    "labels": [
@@ -4504,6 +4540,16 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Irish Writers' Weekend: The World of Maeve Brennan"
+  },
+  "a6645615e33f03f4": {
+   "at": "2026-12-04T14:51:16+00:00",
+   "labels": [
+    "Medicine & health",
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Museum Encounters: Parkinson's Dance Course (January to March 2027)"
   },
   "a689f5c57091eb77": {
    "at": "2026-09-29T12:54:31+00:00",
@@ -5484,6 +5530,15 @@
    "prompt_version": 6,
    "title": "Domestic and Global: At Home with the Morrises"
   },
+  "c6d4394169a1138a": {
+   "at": "2026-12-04T14:51:11+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Whipple Highlights Tour"
+  },
   "c7701e88b425de15": {
    "at": "2026-09-22T09:54:31+00:00",
    "labels": [
@@ -5860,6 +5915,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Ana Mendieta"
+  },
+  "d46732512f0eb951": {
+   "at": "2026-12-04T14:51:22+00:00",
+   "labels": [
+    "Film, animation & media",
+    "Writing & communication",
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "CURRENTS: Ana Viktoria Dzinic, Existers, Louis Morlæ, Ruoru Mou and Claudia Williams"
   },
   "d4878937412fe802": {
    "at": "2026-09-22T09:51:26+00:00",
