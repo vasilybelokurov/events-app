@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T15:37:54.361755+00:00",
+ "generated_at": "2026-12-08T18:20:02.383864+00:00",
  "timezone": "Europe/London",
  "stale_after_hours": 48,
  "verify_after_days": 90,
- "event_count": 273,
+ "event_count": 274,
  "oldest_source_success": "2026-09-22T12:58:59.863293+00:00",
  "sources": [
   {
@@ -21,8 +21,8 @@
    "last_good_count": 32,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": true,
    "fetched": 32
   },
@@ -36,20 +36,20 @@
    "docs": "no published interface; CSS selectors below, recorded 2026-09-21",
    "terms": "https://www.museums.cam.ac.uk/terms-and-conditions",
    "adapter_verified_on": "2026-09-21",
-   "count": 49,
-   "candidate_count": 49,
-   "last_good_count": 49,
+   "count": 48,
+   "candidate_count": 48,
+   "last_good_count": 48,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": true,
-   "detail_attempted": 53,
-   "detail_enriched": 53,
+   "detail_attempted": 49,
+   "detail_enriched": 49,
    "detail_failed": 0,
-   "detail_ages_added": 49,
-   "fetched": 53
+   "detail_ages_added": 45,
+   "fetched": 49
   },
   {
    "key": "talks_cam_darwin",
@@ -66,8 +66,8 @@
    "last_good_count": 8,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "fetched": 8
   },
@@ -86,8 +86,8 @@
    "last_good_count": 0,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 0
@@ -107,8 +107,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -127,8 +127,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -147,8 +147,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -167,8 +167,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -182,16 +182,16 @@
    "docs": "no published interface; CSS selectors below, recorded 2026-09-21",
    "terms": "https://hunterianmuseum.org/privacy-policy/",
    "adapter_verified_on": "2026-09-21",
-   "count": 4,
-   "candidate_count": 4,
-   "last_good_count": 4,
+   "count": 3,
+   "candidate_count": 3,
+   "last_good_count": 3,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
-   "fetched": 4
+   "fetched": 3
   },
   {
    "key": "design_museum",
@@ -208,8 +208,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -228,8 +228,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "fetched": 1
   },
@@ -248,7 +248,7 @@
    "last_good_count": 1,
    "status": "unconfirmed",
    "error": "the page no longer mentions 'utreach'",
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
    "last_success": "2026-09-22T12:58:59.863293+00:00",
    "pagination_complete": null,
    "fetched": 1
@@ -268,8 +268,8 @@
    "last_good_count": 13,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "fetched": 13
   },
@@ -288,7 +288,7 @@
    "last_good_count": 1,
    "status": "empty",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
    "last_success": "2026-11-30T19:07:58.655817+00:00",
    "pagination_complete": null,
    "fetched": 0,
@@ -309,8 +309,8 @@
    "last_good_count": 9,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "fetched": 100
   },
@@ -324,16 +324,16 @@
    "docs": "no published interface; CSS selectors below, recorded 2026-09-22",
    "terms": "https://www.vam.ac.uk/info/terms-conditions",
    "adapter_verified_on": "2026-09-22",
-   "count": 12,
-   "candidate_count": 12,
-   "last_good_count": 12,
+   "count": 13,
+   "candidate_count": 13,
+   "last_good_count": 13,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
-   "fetched": 12
+   "fetched": 13
   },
   {
    "key": "royal_society",
@@ -345,13 +345,13 @@
    "docs": "no published interface; CSS selectors below, recorded 2026-09-22",
    "terms": "https://royalsociety.org/about-us/terms-conditions-policies/",
    "adapter_verified_on": "2026-09-22",
-   "count": 10,
-   "candidate_count": 10,
-   "last_good_count": 10,
+   "count": 9,
+   "candidate_count": 9,
+   "last_good_count": 9,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 10
@@ -371,8 +371,8 @@
    "last_good_count": 12,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 12
@@ -387,16 +387,16 @@
    "docs": "no published interface; CSS selectors below, recorded 2026-09-22",
    "terms": "https://www.bl.uk/terms",
    "adapter_verified_on": "2026-09-22",
-   "count": 59,
-   "candidate_count": 59,
-   "last_good_count": 59,
+   "count": 62,
+   "candidate_count": 62,
+   "last_good_count": 62,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": true,
    "detail_enabled": false,
-   "fetched": 60
+   "fetched": 64
   },
   {
    "key": "photographers_gallery",
@@ -413,8 +413,8 @@
    "last_good_count": 21,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": true,
    "fetched": 21
   },
@@ -433,8 +433,8 @@
    "last_good_count": 34,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": true,
    "detail_enabled": false,
    "fetched": 34
@@ -454,8 +454,8 @@
    "last_good_count": 4,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 4
@@ -475,8 +475,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 1
@@ -496,8 +496,8 @@
    "last_good_count": 1,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 1
@@ -517,8 +517,8 @@
    "last_good_count": 2,
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
-   "last_success": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
+   "last_success": "2026-12-08T18:20:02.383864+00:00",
    "pagination_complete": null,
    "detail_enabled": false,
    "fetched": 2
@@ -538,7 +538,7 @@
    "last_good_count": 4,
    "status": "fetch_error",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.britishmuseum.org/exhibitions-events",
-   "last_attempt": "2026-12-06T15:37:54.361755+00:00",
+   "last_attempt": "2026-12-08T18:20:02.383864+00:00",
    "last_success": "2026-10-22T08:15:58.689549+00:00",
    "pagination_complete": null,
    "carried_over": 3
@@ -584,7 +584,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-d60a6d765e30",
@@ -593,7 +593,7 @@
    "source": "photographers_gallery",
    "source_name": "The Photographers' Gallery",
    "start": "2026-03-01T09:11:04+00:00",
-   "end": "2026-12-31T22:11:04+00:00",
+   "end": "2027-03-28T22:11:04+01:00",
    "all_day": false,
    "ongoing": true,
    "anytime": false,
@@ -609,7 +609,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-be31a5eb4695",
@@ -650,7 +650,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-ae87aafd3d1c",
@@ -686,7 +686,7 @@
     "Creative production",
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-243e4c2acd46",
@@ -721,7 +721,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-3d61396d8aa5",
@@ -757,7 +757,7 @@
     "Design, making & architecture",
     "Teaching & outreach"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "wellcome-e283b45eec4d",
@@ -779,7 +779,7 @@
    "topics": [
     "Display"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-f2604398414d",
@@ -814,7 +814,7 @@
     "Fieldwork & outdoors",
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "royal_society-195165a32fe2",
@@ -846,7 +846,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-b751cf0db2aa",
@@ -884,7 +884,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "wellcome-e36ab22a5421",
@@ -911,7 +911,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "wellcome-e9d4d378f0f7",
@@ -936,7 +936,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "wellcome-32447464d655",
@@ -964,7 +964,7 @@
    "work_styles": [
     "Caring & clinical work"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "wellcome-a346d1ea6d1f",
@@ -988,7 +988,7 @@
     "Audio described",
     "Session"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "wellcome-47633f4551cf",
@@ -1014,7 +1014,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "wellcome-5c15789ce7b8",
@@ -1045,7 +1045,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-db802a7096d0",
@@ -1085,7 +1085,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_museum-977d514cf3a6",
@@ -1138,7 +1138,7 @@
     "Creative production",
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-f759755dcc45",
@@ -1178,7 +1178,7 @@
     "Fieldwork & outdoors",
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_museum-c6c43503b3ff",
@@ -1220,35 +1220,7 @@
    "topics": [
     "Exhibition"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "british_library-b0663ae6d03d",
-   "title": "Agatha Christie: In your local library",
-   "url": "https://events.bl.uk/events/agatha-christie-in-your-local-library",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-10-06T00:00:00+01:00",
-   "end": "2028-10-06T00:00:00+01:00",
-   "all_day": true,
-   "time_text": "Various dates between October 2026 – October 2028",
-   "ongoing": true,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Discover the extraordinary life, characters and plot-twists of the bestselling novelist of all time, Agatha Christie.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "careers": [
-    "Writing & communication"
-   ],
-   "work_styles": [
-    "Research & discovery"
-   ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "whitechapel-f7764376d532",
@@ -1269,7 +1241,7 @@
    "topics": [
     "Exhibition"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "whitechapel-243a25f7136d",
@@ -1290,7 +1262,7 @@
    "topics": [
     "Exhibition"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "whitechapel-29562e63862d",
@@ -1314,7 +1286,35 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "british_library-b0663ae6d03d",
+   "title": "Agatha Christie: In your local library",
+   "url": "https://events.bl.uk/events/agatha-christie-in-your-local-library",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-10-08T00:00:00+01:00",
+   "end": "2028-10-08T00:00:00+01:00",
+   "all_day": true,
+   "time_text": "Various dates between October 2026 – October 2028",
+   "ongoing": true,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Discover the extraordinary life, characters and plot-twists of the bestselling novelist of all time, Agatha Christie.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "careers": [
+    "Writing & communication"
+   ],
+   "work_styles": [
+    "Research & discovery"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_museum-dfc0ab25817d",
@@ -1377,7 +1377,7 @@
     "Medicine & health",
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-dce6b97d2066",
@@ -1417,7 +1417,7 @@
    "work_styles": [
     "Fieldwork & outdoors"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-99c3be4d4b3a",
@@ -1445,7 +1445,7 @@
     "Politics",
     "Society"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-2de763c9be9d",
@@ -1479,7 +1479,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-17a2c2509f87",
@@ -1513,7 +1513,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-c73e0dec37e5",
@@ -1548,7 +1548,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-dd29a54c9dce",
@@ -1588,7 +1588,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-2491c14bc083",
@@ -1629,7 +1629,7 @@
     "Research & discovery",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "estorick-e0cec056e1f5",
@@ -1654,7 +1654,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-ffdf35055753",
@@ -1682,7 +1682,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-e0bb3a0b2b2c",
@@ -1717,7 +1717,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "whitechapel-407f71a003e5",
@@ -1744,7 +1744,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-887fe4027802",
@@ -1772,7 +1772,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-86b1d55a9b99",
@@ -1811,7 +1811,7 @@
    "work_styles": [
     "Fieldwork & outdoors"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-15be381b8061",
@@ -1819,7 +1819,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-01-17T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -1838,7 +1838,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-37dd71405c66",
@@ -1846,7 +1846,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-britain/art-now-clara-hastrup",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-05-16T00:00:00+01:00",
    "all_day": true,
    "ongoing": true,
@@ -1864,7 +1864,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "bank_of_england_museum-8c1ea8eb56a2",
@@ -1872,7 +1872,7 @@
    "url": "https://www.bankofengland.co.uk/museum",
    "source": "bank_of_england_museum",
    "source_name": "Bank of England Museum",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -1899,9 +1899,9 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "provenance": "Built from https://www.bankofengland.co.uk/museum as fetched on 2026-12-06. The page calls itself “Museum”. Confirmed on the page: “Free to visit”; “Monday to Friday, 10am to 5pm”.",
-   "verified_on": "2026-12-06",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "provenance": "Built from https://www.bankofengland.co.uk/museum as fetched on 2026-12-08. The page calls itself “Museum”. Confirmed on the page: “Free to visit”; “Monday to Friday, 10am to 5pm”.",
+   "verified_on": "2026-12-08",
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_engineering_outreach-f46fbb296147",
@@ -1909,7 +1909,7 @@
    "url": "https://www.eng.cam.ac.uk/outreach",
    "source": "cam_engineering_outreach",
    "source_name": "Cambridge Engineering outreach",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -1933,8 +1933,8 @@
     "Design & making",
     "Working with people"
    ],
-   "provenance": "Built from https://www.eng.cam.ac.uk/outreach as fetched on 2026-12-06. The page calls itself “Page has moved”. The page no longer mentions “utreach”, so it may have been repurposed — check the link.",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "provenance": "Built from https://www.eng.cam.ac.uk/outreach as fetched on 2026-12-08. The page calls itself “Page has moved”. The page no longer mentions “utreach”, so it may have been repurposed — check the link.",
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museum_technology-04ee29daeeac",
@@ -1942,7 +1942,7 @@
    "url": "https://www.museumoftechnology.com/whats-on/",
    "source": "cam_museum_technology",
    "source_name": "Cambridge Museum of Technology",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -1962,9 +1962,9 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "provenance": "Built from https://www.museumoftechnology.com/whats-on/ as fetched on 2026-12-06. The page calls itself “Events — Cambridge Museum of Technology”.",
-   "verified_on": "2026-12-06",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "provenance": "Built from https://www.museumoftechnology.com/whats-on/ as fetched on 2026-12-08. The page calls itself “Events — Cambridge Museum of Technology”.",
+   "verified_on": "2026-12-08",
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-537850e68d7f",
@@ -1972,7 +1972,7 @@
    "url": "https://www.vam.ac.uk/event/EaoZE75eXB/design-club-11-14-oct-2026-mar-2027",
    "source": "va_young_people",
    "source_name": "V&A Young People",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-03-13T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2009,7 +2009,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-056bd68c363b",
@@ -2017,7 +2017,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-01-03T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2038,7 +2038,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-14fbf79d0aeb",
@@ -2046,7 +2046,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/gathering-ground",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-03-07T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2068,7 +2068,7 @@
     "Environment & climate",
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-d08e82abb73e",
@@ -2076,7 +2076,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-04-11T00:00:00+01:00",
    "all_day": true,
    "ongoing": true,
@@ -2100,7 +2100,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-90ac83e2d0b3",
@@ -2108,7 +2108,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-05-03T00:00:00+01:00",
    "all_day": true,
    "ongoing": true,
@@ -2126,7 +2126,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-db48ebcf9a0d",
@@ -2134,7 +2134,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-02-21T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2157,7 +2157,7 @@
     "Creative production",
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-b5b505fab81a",
@@ -2165,7 +2165,7 @@
    "url": "https://www.vam.ac.uk/event/NGY9LZGDjL/v-a-east-make-space-oct-dec-2026",
    "source": "va_young_people",
    "source_name": "V&A Young People",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2026-12-10T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2199,7 +2199,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-aba8b8430ea5",
@@ -2207,7 +2207,7 @@
    "url": "https://www.vam.ac.uk/event/e4Q1adGX5qY/meet-the-designer-christie-swallow-2026",
    "source": "va_young_people",
    "source_name": "V&A Young People",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2026-12-12T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2244,7 +2244,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "old_bailey-8b62944aa8c4",
@@ -2252,7 +2252,7 @@
    "url": "https://www.cityoflondon.gov.uk/about-us/law-historic-governance/central-criminal-court",
    "source": "old_bailey",
    "source_name": "Old Bailey public galleries",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2276,9 +2276,9 @@
    "careers": [
     "Law & justice"
    ],
-   "provenance": "Built from https://www.cityoflondon.gov.uk/about-us/law-historic-governance/central-criminal-court as fetched on 2026-12-06. The page calls itself “Central Criminal Court”. Confirmed on the page: “no admission for children under 14”; “photographic identification”.",
-   "verified_on": "2026-12-06",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "provenance": "Built from https://www.cityoflondon.gov.uk/about-us/law-historic-governance/central-criminal-court as fetched on 2026-12-08. The page calls itself “Central Criminal Court”. Confirmed on the page: “no admission for children under 14”; “photographic identification”.",
+   "verified_on": "2026-12-08",
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-0b30936a48a8",
@@ -2286,7 +2286,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-britain/zineb-sedira",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-01-17T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2307,7 +2307,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "science_museum-97a747036909",
@@ -2315,7 +2315,7 @@
    "url": "https://www.sciencemuseum.org.uk/see-and-do/technicians-david-sainsbury-gallery",
    "source": "science_museum",
    "source_name": "Science Museum",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2341,9 +2341,9 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "provenance": "Built from https://www.sciencemuseum.org.uk/see-and-do/technicians-david-sainsbury-gallery as fetched on 2026-12-06. The page calls itself “Technicians: The David Sainsbury Gallery | Science Museum”. Confirmed on the page: “Free entry”; “Open daily”.",
-   "verified_on": "2026-12-06",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "provenance": "Built from https://www.sciencemuseum.org.uk/see-and-do/technicians-david-sainsbury-gallery as fetched on 2026-12-08. The page calls itself “Technicians: The David Sainsbury Gallery | Science Museum”. Confirmed on the page: “Free entry”; “Open daily”.",
+   "verified_on": "2026-12-08",
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-6663db4969c1",
@@ -2351,7 +2351,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-02-14T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2370,7 +2370,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "supreme_court-f670595e50c6",
@@ -2378,7 +2378,7 @@
    "url": "https://www.supremecourt.uk/tours",
    "source": "supreme_court",
    "source_name": "UK Supreme Court tours",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2402,9 +2402,9 @@
    "work_styles": [
     "Working with people"
    ],
-   "provenance": "Built from https://www.supremecourt.uk/tours as fetched on 2026-12-06. The page calls itself “Tours - UK Supreme Court”. Confirmed on the page: “Monday to Friday during term times”.",
-   "verified_on": "2026-12-06",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "provenance": "Built from https://www.supremecourt.uk/tours as fetched on 2026-12-08. The page calls itself “Tours - UK Supreme Court”. Confirmed on the page: “Monday to Friday during term times”.",
+   "verified_on": "2026-12-08",
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-508a9d4f2b8f",
@@ -2412,7 +2412,7 @@
    "url": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
    "source": "tate",
    "source_name": "Tate (London)",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2027-04-11T00:00:00+01:00",
    "all_day": true,
    "ongoing": true,
@@ -2431,7 +2431,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-642789d28837",
@@ -2439,7 +2439,7 @@
    "url": "https://www.vam.ac.uk/event/r4E9edb4/yva-schools-design-takeover-ks3-autumn-2026",
    "source": "va_young_people",
    "source_name": "V&A Young People",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "end": "2026-12-10T00:00:00+00:00",
    "all_day": true,
    "ongoing": true,
@@ -2477,7 +2477,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "design_museum-e2ddddfff9fb",
@@ -2485,7 +2485,7 @@
    "url": "https://designmuseum.org/whats-on",
    "source": "design_museum",
    "source_name": "the Design Museum",
-   "start": "2026-12-06T00:00:00+00:00",
+   "start": "2026-12-08T00:00:00+00:00",
    "all_day": true,
    "ongoing": false,
    "anytime": true,
@@ -2510,289 +2510,9 @@
     "Creative production",
     "Design & making"
    ],
-   "provenance": "Built from https://designmuseum.org/whats-on as fetched on 2026-12-06. The page calls itself “What's on”.",
-   "verified_on": "2026-12-06",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "british_library-64749b35ea2f",
-   "title": "Agatha Christie: A World of Mystery Relaxed Hours",
-   "url": "https://events.bl.uk/events/agatha-christie-a-world-of-mystery-relaxed-hours",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-12-06T11:00:00+00:00",
-   "all_day": false,
-   "time_text": "Sunday 6 December 10.00, 10.30 and 11.00",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Join us for a relaxed opening of Agatha Christie: A World of Mystery",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "price_text": "Free",
-   "is_free": true,
-   "price_from": 0.0,
-   "careers": [
-    "Writing & communication"
-   ],
-   "provenance": "the source gave an end (2026-12-06) before the start (2026-12-06), so it was dropped",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "cam_museums-868010850a3a",
-   "title": "African Legacies in Cambridge Museums Tour",
-   "url": "https://www.museums.cam.ac.uk/events/african-legacies-cambridge-museums-tour-11",
-   "source": "cam_museums",
-   "source_name": "University of Cambridge Museums",
-   "start": "2026-12-06T14:30:00+00:00",
-   "end": "2026-12-06T16:00:00+00:00",
-   "all_day": false,
-   "time_text": "2:30 PM - 4:00 PM",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Join a thought-provoking tour exploring African objects and histories within the University, led by Uncomfortable Cambridge.",
-   "venue_name": "The Fitzwilliam Museum, Museum of Zoology, Museum of Archaeology and Anthropology",
-   "city": "Cambridge",
-   "lat": 52.2035,
-   "lon": 0.1179,
-   "online": false,
-   "price_text": "FREE, booking required",
-   "is_free": true,
-   "price_from": 0.0,
-   "audiences": [
-    "adults",
-    "children",
-    "teens"
-   ],
-   "age_min": 12,
-   "age_text": "12+, Adults (18+)",
-   "topics": [
-    "Tours and trails"
-   ],
-   "careers": [
-    "History & archaeology"
-   ],
-   "work_styles": [
-    "Working with people"
-   ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "cam_museums-c298ccf45e40",
-   "title": "Friends Event: Visit to ING UK Art Collection in London",
-   "url": "https://www.museums.cam.ac.uk/events/friends-event-visit-ing-uk-art-collection-london",
-   "source": "cam_museums",
-   "source_name": "University of Cambridge Museums",
-   "start": "2026-12-07T18:00:00+00:00",
-   "end": "2026-12-07T19:30:00+00:00",
-   "all_day": false,
-   "time_text": "6:00 PM - 7:30 PM",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Join the Friends of Kettle’s Yard on a tour of the ING UK Art Collectionin London, led by its Art and Archive Manager.",
-   "venue_name": "Kettle's Yard",
-   "city": "Cambridge",
-   "lat": 52.2035,
-   "lon": 0.1179,
-   "online": false,
-   "price_text": "£25 Friends, (£32 non-Friends), booking required (price inclusive of 20% VAT)",
-   "is_free": false,
-   "price_from": 25.0,
-   "currency": "GBP",
-   "audiences": [
-    "families"
-   ],
-   "age_text": "All ages",
-   "topics": [
-    "Tours and trails"
-   ],
-   "careers": [
-    "Design, making & architecture",
-    "Arts & performance"
-   ],
-   "work_styles": [
-    "Working with people"
-   ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "lse_events-e737e3ec176e",
-   "title": "Surplus people of the world: on crisis, carceral racism and abolition",
-   "url": "https://www.lse.ac.uk/events/racism-1",
-   "source": "lse_events",
-   "source_name": "LSE public events",
-   "start": "2026-12-07T18:30:00+00:00",
-   "all_day": true,
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Monday 7 December 2026 6.30pm - 8pm",
-   "venue_name": "In-person and online public event (Hong Kong Theatre, Clement House)",
-   "city": "London",
-   "lat": 51.5144,
-   "lon": -0.1165,
-   "online": false,
-   "topics": [
-    "Economics",
-    "Public policy",
-    "Law",
-    "Politics",
-    "Society"
-   ],
-   "careers": [
-    "Politics & public service"
-   ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "british_library-e1c0dada9d65",
-   "title": "Top Ten Christie Killings... In Reverse Order",
-   "url": "https://events.bl.uk/events/top-ten-christie-killings-in-reverse-order",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-12-07T19:00:00+00:00",
-   "all_day": false,
-   "time_text": "Monday 7 December 19.00",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "An evening of terrible things happening to terrible people.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "careers": [
-    "Psychology & neuroscience",
-    "Biology, ecology & vets"
-   ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "royal_society-3b9f97dfacdf",
-   "title": "See Christmas Differently",
-   "url": "https://royalsociety.org/science-events-and-lectures/2026/12/see-christmas-differently/",
-   "source": "royal_society",
-   "source_name": "The Royal Society",
-   "start": "2026-12-08T00:00:00+00:00",
-   "all_day": true,
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "venue_name": "The Royal Society, Carlton House Terrace",
-   "city": "London",
-   "lat": 51.5063,
-   "lon": -0.132,
-   "online": false,
-   "price_text": "Free",
-   "is_free": true,
-   "price_from": 0.0,
-   "topics": [
-    "Research science"
-   ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "british_library-ab197647c715",
-   "title": "How to harness marketplace opportunities",
-   "url": "https://events.bl.uk/events/how-to-harness-marketplace-opportunities",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-12-08T10:00:00+00:00",
-   "all_day": false,
-   "time_text": "Tuesday 8 December 10.00",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Unlock the Secrets to Marketplace Mastery: Building an Effective eCommerce Strategy.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "price_text": "Free",
-   "is_free": true,
-   "price_from": 0.0,
-   "careers": [
-    "Business & entrepreneurship"
-   ],
-   "work_styles": [
-    "Design & making"
-   ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "hunterian_museum-c000e88b9b2c",
-   "title": "Hunterian Drawing Club",
-   "url": "https://hunterianmuseum.org/events/hunterian-drawing-club",
-   "source": "hunterian_museum",
-   "source_name": "Hunterian Museum",
-   "start": "2026-12-08T11:00:00+00:00",
-   "end": "2026-12-08T16:00:00+00:00",
-   "all_day": false,
-   "time_text": "Event 8th December 2026 11:00–16:00",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "A regular meet-up exploring art and anatomy with the extraordinary Hunterian collection for inspiration",
-   "venue_name": "Hunterian Museum, Royal College of Surgeons",
-   "city": "London",
-   "lat": 51.5162,
-   "lon": -0.1173,
-   "online": false,
-   "topics": [
-    "Medicine",
-    "Surgery",
-    "History of science"
-   ],
-   "careers": [
-    "Arts & performance",
-    "Biology, ecology & vets"
-   ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
-  },
-  {
-   "id": "british_library-4782144c6613",
-   "title": "What is a trade mark and how to search for one?",
-   "url": "https://events.bl.uk/events/what-is-a-trade-mark-and-how-to-search-for-one",
-   "source": "british_library",
-   "source_name": "British Library",
-   "start": "2026-12-08T11:00:00+00:00",
-   "all_day": false,
-   "time_text": "Tuesday 8 December 11.00",
-   "ongoing": false,
-   "anytime": false,
-   "exhibition": false,
-   "status": "scheduled",
-   "summary": "Customers need to be able to identify your business from your competition in a highly competitive market place.",
-   "venue_name": "British Library, St Pancras",
-   "city": "London",
-   "lat": 51.5299,
-   "lon": -0.1276,
-   "online": false,
-   "price_text": "Free",
-   "is_free": true,
-   "price_from": 0.0,
-   "careers": [
-    "Law & justice"
-   ],
-   "work_styles": [
-    "Enterprise & leadership"
-   ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "provenance": "Built from https://designmuseum.org/whats-on as fetched on 2026-12-08. The page calls itself “What's on”.",
+   "verified_on": "2026-12-08",
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-f4e24d8a9e96",
@@ -2833,7 +2553,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-6591cc6fb1b0",
@@ -2864,7 +2584,7 @@
     "Environment & climate",
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-719caacde75c",
@@ -2894,7 +2614,7 @@
    "careers": [
     "Politics & public service"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-b667681b097f",
@@ -2921,7 +2641,38 @@
     "Politics",
     "Society"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "british_library-0d44edc26c88",
+   "title": "How do I research my market?",
+   "url": "https://events.bl.uk/events/how-do-i-research-my-market",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-12-09T11:00:00+00:00",
+   "all_day": false,
+   "time_text": "Wednesday 9 December 11.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "A guide to using published market research sources and field research to find information on your business sector.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Business & entrepreneurship"
+   ],
+   "work_styles": [
+    "Enterprise & leadership",
+    "Research & discovery"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-fd3407cec27a",
@@ -2962,7 +2713,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-64b0454ceec4",
@@ -2992,7 +2743,7 @@
    "careers": [
     "Finance & economics"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-37b0e5095e4f",
@@ -3019,7 +2770,7 @@
     "Politics",
     "Society"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-823ea775d352",
@@ -3061,7 +2812,7 @@
     "Research & discovery",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "wellcome-865d5bd88077",
@@ -3087,7 +2838,7 @@
     "Session",
     "Wheelchair accessible"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-3ba3d9a0c9bc",
@@ -3114,7 +2865,7 @@
     "Politics",
     "Society"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-1a739ae7f492",
@@ -3144,7 +2895,7 @@
    "careers": [
     "Environment & climate"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-987823371ea0",
@@ -3168,7 +2919,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-8766a6a74e1b",
@@ -3201,7 +2952,7 @@
    "careers": [
     "Teaching & outreach"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-4599c965cc1f",
@@ -3233,7 +2984,37 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "british_library-309ddba38a2f",
+   "title": "How Cobra can help your business journey",
+   "url": "https://events.bl.uk/events/how-cobra-can-help-your-business-journey",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-12-11T11:00:00+00:00",
+   "all_day": false,
+   "time_text": "Friday 11 December 11.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "When you're starting out in business, trying to find the right information can seem daunting. Well, we can help!",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Business & entrepreneurship"
+   ],
+   "work_styles": [
+    "Enterprise & leadership"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-e4afb28e7128",
@@ -3269,7 +3050,38 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "british_library-a8a78fab0007",
+   "title": "GRANTfinder – Financial support for your business and community",
+   "url": "https://events.bl.uk/events/grant-finder-financial-support-for-your-business-and-community",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-12-11T13:00:00+00:00",
+   "all_day": false,
+   "time_text": "Friday 11 December 13.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "During this webinar the British Library will show you the GRANTfinder business information database.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Finance & economics"
+   ],
+   "work_styles": [
+    "Enterprise & leadership",
+    "Working with people"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-78bfd1cab0ca",
@@ -3310,7 +3122,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-77330ed2452b",
@@ -3349,7 +3161,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-b0bd615c33e9",
@@ -3389,7 +3201,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-6efc878f99e3",
@@ -3417,7 +3229,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-f6dcb78b41b6",
@@ -3461,7 +3273,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-68600ad54165",
@@ -3496,7 +3308,7 @@
     "Design & making",
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-140e25d9fdf0",
@@ -3539,7 +3351,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-4d8b47388bff",
@@ -3581,7 +3393,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-d911aeb2b2d9",
@@ -3625,7 +3437,7 @@
     "Research & discovery",
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-ce702eb76167",
@@ -3666,7 +3478,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-c79e337319c0",
@@ -3705,7 +3517,7 @@
    "careers": [
     "Teaching & outreach"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-ec8421b19129",
@@ -3747,7 +3559,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-67382fab0ebe",
@@ -3774,7 +3586,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "hunterian_museum-be8b58037a9f",
@@ -3804,7 +3616,68 @@
    "careers": [
     "Teaching & outreach"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "british_library-eb4562a18c19",
+   "title": "Introduction to copyright for business",
+   "url": "https://events.bl.uk/events/introduction-to-copyright-for-business",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-12-14T12:00:00+00:00",
+   "all_day": false,
+   "time_text": "Monday 14 December 12.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Learn the basics of copyright and get an introduction to protecting and managing your copyright as well as using the work of others.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Law & justice"
+   ],
+   "work_styles": [
+    "Enterprise & leadership"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "british_library-5c79440296e4",
+   "title": "Start using the British Library for my business",
+   "url": "https://events.bl.uk/events/start-using-the-british-library-for-my-business",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-12-14T14:00:00+00:00",
+   "all_day": false,
+   "time_text": "Monday 14 December 14.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Introduction to the British Library's Business & IP Centre and a practical introduction to essential sources of business information.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "careers": [
+    "Design, making & architecture",
+    "Business & entrepreneurship"
+   ],
+   "work_styles": [
+    "Enterprise & leadership"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-d3025789e8db",
@@ -3829,7 +3702,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-5e9ecec87478",
@@ -3857,7 +3730,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-894fbb7137ce",
@@ -3897,7 +3770,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-9c9acacd8ede",
@@ -3906,9 +3779,9 @@
    "source": "british_library",
    "source_name": "British Library",
    "start": "2026-12-16T11:00:00+00:00",
-   "end": "2026-12-18T11:00:00+00:00",
+   "end": "2027-02-24T10:00:00+00:00",
    "all_day": false,
-   "time_text": "Wednesday 16 11.00 – Friday 18 December 11.00",
+   "time_text": "Wednesday 16 December 2026 11.00 – Wednesday 24 February 2027 10.00",
    "ongoing": true,
    "anytime": false,
    "exhibition": false,
@@ -3925,7 +3798,7 @@
    "work_styles": [
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-6ed5cc9bf96d",
@@ -3963,7 +3836,36 @@
     "Biology, ecology & vets",
     "Teaching & outreach"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "british_library-6de0803d88ef",
+   "title": "Introduction to intellectual property",
+   "url": "https://events.bl.uk/events/introduction-to-intellectual-property",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2026-12-16T14:00:00+00:00",
+   "all_day": false,
+   "time_text": "Wednesday 16 December 14.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "An understanding of intellectual property and its protection is vital for anyone with an idea.",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "last_seen": "2026-12-08T18:20:02.383864+00:00",
+   "careers": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ]
   },
   {
    "id": "british_library-eca63d42c8f1",
@@ -3995,7 +3897,7 @@
     "Design & making",
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-0d33d53a16ac",
@@ -4004,9 +3906,10 @@
    "source": "british_library",
    "source_name": "British Library",
    "start": "2026-12-17T10:00:00+00:00",
+   "end": "2027-02-22T13:00:00+00:00",
    "all_day": false,
-   "time_text": "Thursday 17 December 10.00",
-   "ongoing": false,
+   "time_text": "Thursday 17 December 2026 10.00 – Monday 22 February 2027 13.00",
+   "ongoing": true,
    "anytime": false,
    "exhibition": false,
    "status": "scheduled",
@@ -4022,7 +3925,7 @@
    "work_styles": [
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-d3346af63f08",
@@ -4058,7 +3961,7 @@
    "careers": [
     "Teaching & outreach"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-2766a3a04862",
@@ -4067,9 +3970,10 @@
    "source": "british_library",
    "source_name": "British Library",
    "start": "2026-12-17T13:00:00+00:00",
+   "end": "2027-02-23T12:00:00+00:00",
    "all_day": false,
-   "time_text": "Thursday 17 December 13.00",
-   "ongoing": false,
+   "time_text": "Thursday 17 December 2026 13.00 – Tuesday 23 February 2027 12.00",
+   "ongoing": true,
    "anytime": false,
    "exhibition": false,
    "status": "scheduled",
@@ -4086,7 +3990,7 @@
     "Enterprise & leadership",
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "hunterian_museum-fe3922aa4f75",
@@ -4119,7 +4023,7 @@
    "work_styles": [
     "Caring & clinical work"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-42874912a7c5",
@@ -4144,7 +4048,7 @@
    "topics": [
     "Members Only"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-60ad263e8b94",
@@ -4153,9 +4057,9 @@
    "source": "photographers_gallery",
    "source_name": "The Photographers' Gallery",
    "start": "2026-12-17T18:00:00+00:00",
-   "end": "2026-12-17T20:00:00+00:00",
+   "end": "2026-12-17T19:00:00+00:00",
    "all_day": false,
-   "time_text": "6–8pm",
+   "time_text": "6–7pm",
    "ongoing": false,
    "anytime": false,
    "exhibition": false,
@@ -4173,7 +4077,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-4703c79d9603",
@@ -4209,7 +4113,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-5ea512f52b33",
@@ -4247,7 +4151,7 @@
    "careers": [
     "Computing & AI"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-f42d96ef0713",
@@ -4294,7 +4198,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-cbdbb7570177",
@@ -4338,7 +4242,7 @@
     "Research & discovery",
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-31848273acf5",
@@ -4380,7 +4284,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-0cbb6ba1f286",
@@ -4422,7 +4326,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-f9921b43ba16",
@@ -4463,7 +4367,7 @@
    "careers": [
     "Chemistry & materials"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-faebd2d4ff0d",
@@ -4506,7 +4410,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-be30e2f0dbff",
@@ -4535,7 +4439,7 @@
     "Creative production",
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-123e00553104",
@@ -4563,7 +4467,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-a644d75d366d",
@@ -4591,7 +4495,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-d421594ea471",
@@ -4619,7 +4523,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-aa4a474c1d77",
@@ -4650,7 +4554,7 @@
     "Medicine & health",
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-9812280f1f3d",
@@ -4690,7 +4594,7 @@
    "work_styles": [
     "Fieldwork & outdoors"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-f0e7b68b9c7a",
@@ -4720,7 +4624,7 @@
    "careers": [
     "Computing & AI"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-5ddd71f04d39",
@@ -4747,7 +4651,7 @@
     "Politics",
     "Society"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-07cef76ffa80",
@@ -4774,7 +4678,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "lse_events-693a6a243c41",
@@ -4807,7 +4711,41 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "lse_events-c6732af81326",
+   "title": "A system built without us: women’s health, hidden in plain sight",
+   "url": "https://www.lse.ac.uk/events/women-health",
+   "source": "lse_events",
+   "source_name": "LSE public events",
+   "start": "2027-01-13T18:30:00+00:00",
+   "all_day": true,
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Wednesday 13 January 2027 6.30pm - 8pm",
+   "venue_name": "In-person and online public event (LSE campus, venue tbc to ticketholders)",
+   "city": "London",
+   "lat": 51.5144,
+   "lon": -0.1165,
+   "online": false,
+   "topics": [
+    "Economics",
+    "Public policy",
+    "Law",
+    "Politics",
+    "Society"
+   ],
+   "work_styles": [
+    "Design & making"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00",
+   "careers": [
+    "Medicine & health",
+    "Biology, ecology & vets"
+   ]
   },
   {
    "id": "rigb-76212f6d5dd0",
@@ -4848,7 +4786,51 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "va_young_people-e9f340f686ec",
+   "title": "Make Space (January-March 2027)",
+   "url": "https://www.vam.ac.uk/event/W0aJqvZ1WZ/make-space-january-march-2027",
+   "source": "va_young_people",
+   "source_name": "V&A Young People",
+   "start": "2027-01-14T00:00:00+00:00",
+   "end": "2027-03-11T00:00:00+00:00",
+   "all_day": true,
+   "ongoing": true,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Workshop Make Space (January-March 2027) Thursday, 14 January 2027 – Thursday, 11 March 2027 V&A East Storehouse",
+   "venue_name": "V&A South Kensington",
+   "city": "London",
+   "lat": 51.4966,
+   "lon": -0.1722,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "audiences": [
+    "teens"
+   ],
+   "age_min": 13,
+   "age_max": 26,
+   "age_text": "for young creatives aged 13-26",
+   "topics": [
+    "Design",
+    "Art",
+    "Craft",
+    "Fashion",
+    "Digital media",
+    "Architecture"
+   ],
+   "careers": [
+    "Design, making & architecture"
+   ],
+   "work_styles": [
+    "Design & making"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-b1b3e9fcc8bf",
@@ -4885,7 +4867,7 @@
    "careers": [
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "ica-47db31669f34",
@@ -4912,7 +4894,47 @@
     "Writing & communication",
     "Design, making & architecture"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "cam_museums-2ec711c86797",
+   "title": "Sonic Improvisation with Rita Nakad",
+   "url": "https://www.museums.cam.ac.uk/events/sonic-improvisation-rita-nakad",
+   "source": "cam_museums",
+   "source_name": "University of Cambridge Museums",
+   "start": "2027-01-15T17:30:00+00:00",
+   "end": "2027-01-15T19:00:00+00:00",
+   "all_day": false,
+   "time_text": "5:30 PM - 7:00 PM",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "An evening of music in the galleries inspired by the 'No Provenance' exhibition.",
+   "venue_name": "Museum of Archaeology and Anthropology",
+   "city": "Cambridge",
+   "lat": 52.2035,
+   "lon": 0.1179,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "audiences": [
+    "families"
+   ],
+   "age_text": "All ages",
+   "topics": [
+    "After hours",
+    "Concerts and performances"
+   ],
+   "careers": [
+    "Film, animation & media",
+    "Design, making & architecture"
+   ],
+   "work_styles": [
+    "Creative production"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "hunterian_museum-3dac20c35011",
@@ -4946,7 +4968,7 @@
     "Caring & clinical work",
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-e7ce07528279",
@@ -4986,7 +5008,7 @@
    "careers": [
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "royal_society-e4b02dbfb0c8",
@@ -5014,7 +5036,7 @@
    "careers": [
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-ac4a78bc11d0",
@@ -5055,7 +5077,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-546eda599882",
@@ -5088,7 +5110,7 @@
     "Environment & climate",
     "Computing & AI"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-a6ef7d992edb",
@@ -5125,7 +5147,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-080eff53dcb2",
@@ -5168,7 +5190,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-7c881b61d68e",
@@ -5212,7 +5234,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-a712877790b3",
@@ -5255,7 +5277,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-afe65f1c6b7e",
@@ -5295,7 +5317,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-dc012a4feec4",
@@ -5338,7 +5360,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-448622142d7c",
@@ -5366,7 +5388,7 @@
    "work_styles": [
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-89faf41765c1",
@@ -5393,7 +5415,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_darwin-f119efc01440",
@@ -5422,7 +5444,7 @@
     "Politics & public service"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-b8276c880616",
@@ -5446,7 +5468,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-a0b19c02e2c9",
@@ -5477,7 +5499,7 @@
     "Design & making"
    ],
    "provenance": "the source gave an end (2027-01-24) before the start (2027-01-24), so it was dropped",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-e39a33c8aad4",
@@ -5510,7 +5532,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-1d834223405b",
@@ -5539,7 +5561,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-cce8e893be68",
@@ -5574,7 +5596,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-a1b3ecd383c8",
@@ -5609,7 +5631,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-5d7db1cd2ccb",
@@ -5651,7 +5673,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-c9ce86982d0b",
@@ -5687,7 +5709,7 @@
     "Design & making",
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_darwin-47e5cd957554",
@@ -5719,7 +5741,7 @@
     "Writing & communication"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-2f21d85e4ee8",
@@ -5748,7 +5770,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-e6cefafbf1bf",
@@ -5790,7 +5812,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-b7ca03bf0ce3",
@@ -5819,7 +5841,7 @@
    "topics": [
     "Talks & Events"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-a74b713953dd",
@@ -5860,7 +5882,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-b97024ed3213",
@@ -5888,7 +5910,7 @@
     "Film, animation & media",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-029fe69758b2",
@@ -5921,7 +5943,7 @@
     "Creative production",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-7c20ce84d4f9",
@@ -5963,11 +5985,11 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "royal_society-4616d4fd4a77",
-   "title": "Ferrier Prize Lecture delivered by Professor Kenneth Harris",
+   "title": "Ferrier Prize Lecture: Neuroscience in the age of AI",
    "url": "https://royalsociety.org/science-events-and-lectures/2027/02/ferrier-prize-lecture/",
    "source": "royal_society",
    "source_name": "The Royal Society",
@@ -5988,7 +6010,10 @@
    "topics": [
     "Research science"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "careers": [
+    "Psychology & neuroscience"
+   ],
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-60e4472e2425",
@@ -6018,7 +6043,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-07a7a0f58a34",
@@ -6055,7 +6080,7 @@
     "Working with people",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-60de45f89362",
@@ -6079,7 +6104,7 @@
    "careers": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_darwin-80c80e7c862d",
@@ -6116,7 +6141,7 @@
     "Research & discovery"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-38901505f489",
@@ -6141,7 +6166,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-7cb8b06b2b32",
@@ -6169,7 +6194,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-b60176c38f1f",
@@ -6197,7 +6222,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-a29bf79a58da",
@@ -6236,7 +6261,7 @@
    "careers": [
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-85a5e56705ac",
@@ -6267,7 +6292,7 @@
     "Creative production",
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-70a106b03b75",
@@ -6293,7 +6318,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-38680da4b6df",
@@ -6326,7 +6351,7 @@
     "Design & making",
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_public-f87f5bf47243",
@@ -6357,7 +6382,7 @@
     "Research & discovery"
    ],
    "provenance": "the source gave an end (2017-02-10) before the start (2027-02-10), so it was dropped",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-4303b74c0718",
@@ -6387,7 +6412,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-3ba93f1a7c06",
@@ -6422,7 +6447,7 @@
     "Creative production",
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-5e96c43e8553",
@@ -6448,7 +6473,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_darwin-de3802741656",
@@ -6486,7 +6511,7 @@
     "Writing & communication"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-51e2424adaa1",
@@ -6521,7 +6546,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-17b152d72ca5",
@@ -6550,7 +6575,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "va_young_people-192a16c51419",
@@ -6595,7 +6620,7 @@
     "Creative production",
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-498aa02ade1d",
@@ -6634,7 +6659,7 @@
    "careers": [
     "Maths, data & statistics"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-9dfd71a633da",
@@ -6678,7 +6703,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-23463b147f3e",
@@ -6715,7 +6740,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-775deb53baa8",
@@ -6739,7 +6764,7 @@
    "careers": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_public-92697af5accc",
@@ -6770,7 +6795,7 @@
     "Design & making",
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-6aad1b87e26f",
@@ -6794,7 +6819,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-71f9dccc778a",
@@ -6822,7 +6847,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-f628165706a5",
@@ -6862,7 +6887,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-37a4847b9148",
@@ -6886,7 +6911,7 @@
    "careers": [
     "Politics & public service"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-1f02ce3b1f9b",
@@ -6913,7 +6938,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_darwin-86cdd5af41fb",
@@ -6947,7 +6972,7 @@
     "Research & discovery"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-1c8c8d81a434",
@@ -6971,7 +6996,7 @@
    "careers": [
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-22d17f8be1de",
@@ -7013,7 +7038,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-8d750e50286e",
@@ -7056,7 +7081,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-ce0c34af7de3",
@@ -7095,7 +7120,7 @@
    "careers": [
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-91b9801324a2",
@@ -7119,7 +7144,7 @@
    "careers": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-3f0396d5f1ba",
@@ -7145,7 +7170,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-a4d31743bbbf",
@@ -7185,7 +7210,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-2dd5c02d1291",
@@ -7212,7 +7237,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-06c9be47a59d",
@@ -7241,7 +7266,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_darwin-456cd2c324d1",
@@ -7268,7 +7293,7 @@
     "Politics & public service"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-5299f8f7ee7e",
@@ -7296,7 +7321,7 @@
    "work_styles": [
     "Caring & clinical work"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-fedc19553bfe",
@@ -7340,7 +7365,7 @@
     "Caring & clinical work",
     "Data & quantitative analysis"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-7eaa49ea250d",
@@ -7369,7 +7394,34 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
+  },
+  {
+   "id": "british_library-017e217c0838",
+   "title": "Family Festival: Who Dunnit?",
+   "url": "https://events.bl.uk/events/family-festival-who-dunnit",
+   "source": "british_library",
+   "source_name": "British Library",
+   "start": "2027-02-27T12:00:00+00:00",
+   "all_day": false,
+   "time_text": "Saturday 27 February 2027 12.00",
+   "ongoing": false,
+   "anytime": false,
+   "exhibition": false,
+   "status": "scheduled",
+   "summary": "Calling all little sleuths and curious grown-ups!",
+   "venue_name": "British Library, St Pancras",
+   "city": "London",
+   "lat": 51.5299,
+   "lon": -0.1276,
+   "online": false,
+   "price_text": "Free",
+   "is_free": true,
+   "price_from": 0.0,
+   "last_seen": "2026-12-08T18:20:02.383864+00:00",
+   "careers": [
+    "Writing & communication"
+   ]
   },
   {
    "id": "rigb-839655a02db5",
@@ -7409,7 +7461,7 @@
     "Medicine & health",
     "Psychology & neuroscience"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-a2fc8953df4b",
@@ -7450,7 +7502,7 @@
    "work_styles": [
     "Working with people"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-324147aa1cd3",
@@ -7480,7 +7532,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-d2bc6a04e09d",
@@ -7505,7 +7557,7 @@
     "Biology, ecology & vets",
     "History & archaeology"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_public-d0a444f55407",
@@ -7535,7 +7587,7 @@
    "work_styles": [
     "Data & quantitative analysis"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-6dfce61cae93",
@@ -7561,7 +7613,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-555a13f28b5a",
@@ -7603,7 +7655,7 @@
     "Design & making",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-ba3da7986afd",
@@ -7627,7 +7679,7 @@
    "careers": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "royal_society-6187856f2014",
@@ -7657,7 +7709,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "wellcome-c5ee5ff7c86a",
@@ -7688,7 +7740,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-fcca2c666803",
@@ -7714,7 +7766,7 @@
     "Chemistry & materials",
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_darwin-fd29aedb6fcf",
@@ -7750,7 +7802,7 @@
     "Working with people"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-03fffab2bb11",
@@ -7776,7 +7828,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-eb258c5d3a6e",
@@ -7800,7 +7852,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-f49d378fa1a1",
@@ -7842,7 +7894,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-539593403d64",
@@ -7887,7 +7939,7 @@
     "Design & making",
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-004cb8535a75",
@@ -7916,7 +7968,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-3ddb07b096a3",
@@ -7958,7 +8010,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-2ee7d73f5379",
@@ -8000,7 +8052,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-fce849194b43",
@@ -8032,7 +8084,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "photographers_gallery-8f312a74069d",
@@ -8067,7 +8119,7 @@
     "Creative production",
     "Enterprise & leadership"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-7593d956ff6d",
@@ -8093,7 +8145,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_darwin-0899cc4aa7d0",
@@ -8124,7 +8176,7 @@
     "Fieldwork & outdoors"
    ],
    "provenance": "also listed by talks_cam_public",
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-1e6fefb964fb",
@@ -8165,7 +8217,7 @@
    "careers": [
     "Computing & AI"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-28381cedab38",
@@ -8204,7 +8256,7 @@
    "careers": [
     "Maths, data & statistics"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_public-ea6b4b0ea5b0",
@@ -8234,7 +8286,7 @@
     "Fieldwork & outdoors",
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-2e02db61b825",
@@ -8277,7 +8329,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-f6f2dd72e998",
@@ -8303,7 +8355,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-fa24ee793d6b",
@@ -8330,7 +8382,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-72e7bcab6c94",
@@ -8357,7 +8409,7 @@
     "Chemistry & materials",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-3f41fff4695c",
@@ -8381,7 +8433,7 @@
    "careers": [
     "History & archaeology"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-d03a458f7ea1",
@@ -8420,7 +8472,7 @@
    "careers": [
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-1191431b1b90",
@@ -8460,7 +8512,7 @@
    "careers": [
     "Maths, data & statistics"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-b35822cab545",
@@ -8498,7 +8550,7 @@
    "careers": [
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-fa22733ab3ad",
@@ -8525,7 +8577,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-7f74c6045f9d",
@@ -8564,7 +8616,7 @@
     "Medicine & health",
     "Psychology & neuroscience"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-513bf4cb0bc2",
@@ -8590,7 +8642,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-1afe9dc90467",
@@ -8622,7 +8674,7 @@
    "work_styles": [
     "Creative production"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-619da6beea70",
@@ -8665,7 +8717,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-f74b5282fe17",
@@ -8707,7 +8759,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-baa9c1dc78d5",
@@ -8749,7 +8801,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-e34e8c38516d",
@@ -8789,7 +8841,7 @@
    "careers": [
     "Biology, ecology & vets"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-d6bb2e5a242d",
@@ -8817,7 +8869,7 @@
    "work_styles": [
     "Research & discovery"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-570f0f0d3cec",
@@ -8843,7 +8895,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-a05e4b1698f0",
@@ -8869,7 +8921,7 @@
    "careers": [
     "Design, making & architecture"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-35cc7b8908ef",
@@ -8895,7 +8947,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-55ea7db5b8bf",
@@ -8937,7 +8989,7 @@
    "work_styles": [
     "Argument & advocacy"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-e0f6836c63e3",
@@ -8968,7 +9020,7 @@
     "Creative production",
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "royal_society-5063fa0dee6e",
@@ -8998,7 +9050,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "talks_cam_public-ed54bea9dc6d",
@@ -9019,7 +9071,7 @@
    "topics": [
     "Public lecture"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "rigb-9ee74400087d",
@@ -9062,7 +9114,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-de1bd28fe353",
@@ -9092,7 +9144,7 @@
    "work_styles": [
     "Writing & communication"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "royal_society-4de12f1a8b7b",
@@ -9122,7 +9174,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-4762cf7fcdca",
@@ -9148,7 +9200,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-88fb483741ce",
@@ -9174,7 +9226,7 @@
     "Engineering",
     "Physics & space"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "royal_society-6b5cf085600b",
@@ -9202,7 +9254,7 @@
    "careers": [
     "Environment & climate"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-ace7e75d0567",
@@ -9228,7 +9280,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-b2c11aa2c15b",
@@ -9254,7 +9306,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-9b33d394a166",
@@ -9280,7 +9332,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "british_library-386dcb2154a6",
@@ -9309,7 +9361,7 @@
     "Creative production",
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-5cd0b95dfbf8",
@@ -9335,7 +9387,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "royal_society-b88e9239ecae",
@@ -9365,7 +9417,7 @@
     "Physics & space",
     "Chemistry & materials"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "cam_museums-0dca29efb10b",
@@ -9402,7 +9454,7 @@
    "work_styles": [
     "Design & making"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "royal_society-768b093e7ad9",
@@ -9427,7 +9479,7 @@
    "topics": [
     "Research science"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-1cc667f103fc",
@@ -9453,7 +9505,7 @@
    "careers": [
     "Arts & performance"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   },
   {
    "id": "tate-b9c050b24b73",
@@ -9479,7 +9531,7 @@
    "careers": [
     "History & archaeology"
    ],
-   "last_seen": "2026-12-06T15:37:54.361755+00:00"
+   "last_seen": "2026-12-08T18:20:02.383864+00:00"
   }
  ],
  "build_warnings": [

@@ -125,6 +125,15 @@
    "prompt_version": 6,
    "title": "Gazing Back at the Gaze"
   },
+  "0229f7a260c624f4": {
+   "at": "2026-12-08T18:23:37+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Make Space (January-March 2027)"
+  },
   "02e07e5c1719c660": {
    "at": "2026-10-30T12:55:31+00:00",
    "labels": [],
@@ -529,6 +538,16 @@
    "prompt_version": 6,
    "title": "Light Night Leeds: Far, Far Away by Lightspray Visual"
   },
+  "0f1de4015c44eb67": {
+   "at": "2026-12-08T18:23:42+00:00",
+   "labels": [
+    "Film, animation & media",
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Sonic Improvisation with Rita Nakad"
+  },
   "0f5751285d3f1455": {
    "at": "2026-09-22T09:52:45+00:00",
    "labels": [
@@ -676,6 +695,16 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "American Writers’ Week"
+  },
+  "16d6fe061feef5df": {
+   "at": "2026-12-08T18:23:32+00:00",
+   "labels": [
+    "Medicine & health",
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "A system built without us: women’s health, hidden in plain sight"
   },
   "1733efc588c74417": {
    "at": "2026-09-29T12:54:49+00:00",
@@ -1077,6 +1106,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "God Save the Queens!"
+  },
+  "2524199387282320": {
+   "at": "2026-12-08T18:23:28+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Introduction to intellectual property"
   },
   "2562c270ab88924b": {
    "at": "2026-11-25T17:16:48+00:00",
@@ -2121,6 +2161,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Top Ten Christie Killings... In Reverse Order"
+  },
+  "4f3715ba2dd452c0": {
+   "at": "2026-12-08T18:23:47+00:00",
+   "labels": [
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Family Festival: Who Dunnit?"
   },
   "4ffc341bc7feedac": {
    "at": "2026-12-02T02:25:05+00:00",
@@ -5686,6 +5735,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Tate Collective After Hours: Frida: The Making of an Icon"
+  },
+  "cc97663fa47046af": {
+   "at": "2026-12-08T18:23:44+00:00",
+   "labels": [
+    "Psychology & neuroscience"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Ferrier Prize Lecture: Neuroscience in the age of AI"
   },
   "cd0578f4fcb99034": {
    "at": "2026-09-22T09:51:56+00:00",
