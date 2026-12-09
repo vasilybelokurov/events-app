@@ -742,6 +742,15 @@
    "prompt_version": 6,
    "title": "Teachers’ Session: Looking at & playing with photographs, together"
   },
+  "193dfb6225e80e6a": {
+   "at": "2026-12-09T20:56:19+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Family Under 5s Workshops: That's Not My… Winter Storytelling Event"
+  },
   "1953aa9f24323cee": {
    "at": "2026-10-23T11:43:54+00:00",
    "labels": [
@@ -2491,6 +2500,13 @@
    "prompt_version": 6,
    "title": "Family Workshop: The Twirly Wiggly Story, Craft & Dance"
   },
+  "591a52db9c5c15b7": {
+   "at": "2026-12-09T20:56:16+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "To understand the causes of things… and then do something about them!"
+  },
   "592c1e979244b97b": {
    "at": "2026-09-25T11:54:38+00:00",
    "labels": [],
@@ -2849,6 +2865,13 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Do social media platforms make people happy?"
+  },
+  "650a9efc63e9c810": {
+   "at": "2026-12-09T20:56:13+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Daniel Tong (piano) - 200th Beethoven Anniversary"
   },
   "65ac8bbe374e714f": {
    "at": "2026-10-23T11:43:42+00:00",
@@ -3400,6 +3423,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Spotlight Talk: Helen Ede and Knitting"
+  },
+  "7ac8a0bb6aabaa22": {
+   "at": "2026-12-09T20:56:26+00:00",
+   "labels": [
+    "Politics & public service"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "International relations in a changing world: past, present and future"
   },
   "7ad1efdcbc296d2b": {
    "at": "2026-10-22T08:32:42+00:00",
@@ -5047,6 +5079,13 @@
    "prompt_version": 6,
    "title": "Members' Tour: William Eggleston and Sanlé Sory"
   },
+  "b2c5be9465956860": {
+   "at": "2026-12-09T20:56:24+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "EVENT CANCELLED: AI and democracy"
+  },
   "b3302834f9691a60": {
    "at": "2026-09-22T09:57:01+00:00",
    "labels": [
@@ -6131,6 +6170,13 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Women artists in conflict zones: imagination as an act of resistance"
+  },
+  "d7e4a369b9e2f676": {
+   "at": "2026-12-09T20:56:21+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Six challenges for the social sciences: inequality"
   },
   "d898f846f1800e07": {
    "at": "2026-10-22T11:56:49+00:00",
