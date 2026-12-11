@@ -264,6 +264,16 @@
    "prompt_version": 6,
    "title": "Book Launch, Talk & Signing, Tiggy Maconochie: All the Pretty Horses in Art and Photography,"
   },
+  "06b6240067d1c193": {
+   "at": "2026-12-11T23:28:40+00:00",
+   "labels": [
+    "Environment & climate",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "How and why are Greenland and Antarctica melting? The fluid mechanics of rapid ice loss - Professor Jerome Neufeld"
+  },
   "06bf85e7dad3b539": {
    "at": "2026-09-29T12:54:52+00:00",
    "labels": [
@@ -990,6 +1000,15 @@
    "prompt_version": 6,
    "title": "Art Now: Clara Hastrup"
   },
+  "20097836602c3c16": {
+   "at": "2026-12-11T23:28:48+00:00",
+   "labels": [
+    "Politics & public service"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Delia Smith's Ingredients of Democracy"
+  },
   "2039fffd647b99aa": {
    "at": "2026-09-22T09:56:00+00:00",
    "labels": [
@@ -1145,6 +1164,17 @@
    "prompt_version": 6,
    "title": "The man who broke reality: Niels Bohr and the making of 20th-century physics"
   },
+  "25a219ace70c9aa9": {
+   "at": "2026-12-11T23:28:30+00:00",
+   "labels": [
+    "Biology, ecology & vets",
+    "Chemistry & materials",
+    "Computing & AI"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Bridget Yee (piano)"
+  },
   "25d2770f559816c3": {
    "at": "2026-09-22T09:52:29+00:00",
    "labels": [],
@@ -1189,6 +1219,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Lunchtime Lecture: Meet the Christie Curators"
+  },
+  "29a71d083320c7e6": {
+   "at": "2026-12-11T23:28:25+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "EMERGING LONDON"
   },
   "29b1479faaf90b70": {
    "at": "2026-09-24T11:48:23+00:00",
@@ -1722,6 +1761,15 @@
    "prompt_version": 6,
    "title": "Sirkka-Liisa Konttinen: Northern Light"
   },
+  "3bf8070fd0a2809e": {
+   "at": "2026-12-11T23:28:55+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Ink: Life upon Life"
+  },
   "3c7325df6dcd7cac": {
    "at": "2026-09-30T12:37:49+00:00",
    "labels": [
@@ -2089,6 +2137,17 @@
    "prompt_version": 6,
    "title": "The Hayekian case for wage flexibility in an AI economy"
   },
+  "4bff762fa526dcf2": {
+   "at": "2026-12-11T23:28:43+00:00",
+   "labels": [
+    "Environment & climate",
+    "Design, making & architecture",
+    "Teaching & outreach"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Relaxed Early Opening for Families"
+  },
   "4ccc801fc2842c00": {
    "at": "2026-09-22T09:51:31+00:00",
    "labels": [],
@@ -2233,6 +2292,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Is Bitcoin the way to a better money? Is gold?"
+  },
+  "514b473bef7156a1": {
+   "at": "2026-12-11T23:28:33+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Create a Craft Flower Bouquet with Fatimah Mujtaba"
   },
   "5157b68a026dd2e6": {
    "at": "2026-10-22T11:59:21+00:00",
@@ -3467,6 +3535,15 @@
    "prompt_version": 6,
    "title": "A Moment in Time Photography Display"
   },
+  "7bb16d12b079357e": {
+   "at": "2026-12-11T23:28:27+00:00",
+   "labels": [
+    "Finance & economics"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Navigating the changing global economic order: a refreshed UK strategy"
+  },
   "7c30a53800442ccc": {
    "at": "2026-09-22T09:51:08+00:00",
    "labels": [
@@ -3583,6 +3660,16 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Start-up Stars: From purpose to profit"
+  },
+  "801daae458625d4e": {
+   "at": "2026-12-11T23:28:53+00:00",
+   "labels": [
+    "Biology, ecology & vets",
+    "Environment & climate"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Cooperation for Nature - Dr Mike Rands, Cambridge Conservation Initiative"
   },
   "805ee929f927de8c": {
    "at": "2026-11-25T17:17:07+00:00",
@@ -4300,6 +4387,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Upstart presents: Creative Frequencies (November 2026)"
+  },
+  "9afe23637870460b": {
+   "at": "2026-12-11T23:28:45+00:00",
+   "labels": [
+    "Medicine & health",
+    "Engineering",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Wilkins-Bernal-Medawar Prize Lecture: Science as it might have been"
   },
   "9b81ea3ba5259955": {
    "at": "2026-09-22T09:51:20+00:00",
@@ -5402,6 +5500,15 @@
    "prompt_version": 6,
    "title": "The harms of extreme wealth: launching the evidence review"
   },
+  "bdd748af18e57fbc": {
+   "at": "2026-12-11T23:28:31+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Capture your portrait with Jasprit Singh"
+  },
   "be1779b9de725251": {
    "at": "2026-09-30T12:37:45+00:00",
    "labels": [],
@@ -5646,6 +5753,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Dynasties in Dialogue: The Tang, the Qing, and China Today"
+  },
+  "c795401546dba8bd": {
+   "at": "2026-12-11T23:28:46+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Family Workshop: Mystery Windows"
   },
   "c7eaf1608c993bd8": {
    "at": "2026-12-02T02:27:16+00:00",
@@ -6813,6 +6929,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "The neuroscience of sadness"
+  },
+  "f17f908a51085b31": {
+   "at": "2026-12-11T23:28:34+00:00",
+   "labels": [
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "America Now! New York State of Mind"
   },
   "f1893ac97b2b8fe8": {
    "at": "2026-09-25T11:54:40+00:00",
