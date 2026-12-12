@@ -2293,6 +2293,15 @@
    "prompt_version": 6,
    "title": "Is Bitcoin the way to a better money? Is gold?"
   },
+  "51284343c7791a83": {
+   "at": "2026-12-12T22:09:42+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Family Design Challenge, Term Time"
+  },
   "514b473bef7156a1": {
    "at": "2026-12-11T23:28:33+00:00",
    "labels": [
