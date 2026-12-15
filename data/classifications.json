@@ -6112,6 +6112,15 @@
    "prompt_version": 6,
    "title": "Legal Storyteller Live!"
   },
+  "d380db8b9c9e2533": {
+   "at": "2026-12-15T01:38:39+00:00",
+   "labels": [
+    "Environment & climate"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Family Workshop: The Great Race"
+  },
   "d3b73b11b7a75f6a": {
    "at": "2026-10-22T11:57:00+00:00",
    "labels": [
@@ -6760,6 +6769,16 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Young V&A Schools: Design Takeover – KS3 (Autumn 2026)"
+  },
+  "eb0ca1ce8e3d6bcc": {
+   "at": "2026-12-15T01:38:36+00:00",
+   "labels": [
+    "Environment & climate",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "How and Why are Greenland and Antarctica Melting? The Fluid Mechanics of Rapid Ice Loss - Professor Jerome Neufeld"
   },
   "ebb8c5b84a0645e6": {
    "at": "2026-09-22T09:55:37+00:00",
