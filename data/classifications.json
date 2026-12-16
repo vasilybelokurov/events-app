@@ -458,6 +458,13 @@
    "prompt_version": 6,
    "title": "Offcut Afternoons"
   },
+  "0bfa4f88c48717bd": {
+   "at": "2026-12-16T02:21:11+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Life and Depth"
+  },
   "0c467ada240ef2e2": {
    "at": "2026-11-25T17:16:28+00:00",
    "labels": [
@@ -882,6 +889,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Routes To Market"
+  },
+  "1b89546d05f505bf": {
+   "at": "2026-12-16T02:21:06+00:00",
+   "labels": [
+    "Politics & public service"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Security Cooperation in a Volatile World - Ms Suzanne Raine, Selwyn College Cambridge"
   },
   "1c26a106c343eb2c": {
    "at": "2026-11-16T15:44:30+00:00",
@@ -2277,6 +2293,15 @@
    "prompt_version": 6,
    "title": "Young Adult Crime Fiction Fest: Lucy Foley and Friends"
   },
+  "50cf64c251031ad5": {
+   "at": "2026-12-16T02:21:13+00:00",
+   "labels": [
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Curating Toni Morrison's Random House List"
+  },
   "510ab1a344fcf09f": {
    "at": "2026-10-22T08:29:53+00:00",
    "labels": [],
@@ -2638,6 +2663,15 @@
    "prompt_version": 6,
    "title": "CSAR lecture: Looking inside the box: PET imaging and blood tests as windows into brain biology in dementia - Dr. Maura "
   },
+  "5aa15f3650790788": {
+   "at": "2026-12-16T02:20:55+00:00",
+   "labels": [
+    "Teaching & outreach"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Animal Tails: Big & Small"
+  },
   "5ac7aa7be3fe4998": {
    "at": "2026-09-28T13:56:30+00:00",
    "labels": [
@@ -2706,6 +2740,16 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "How to develop your business strategy – Business Model Canvas"
+  },
+  "5cfaefb8a1c3aec7": {
+   "at": "2026-12-16T02:21:18+00:00",
+   "labels": [
+    "Film, animation & media",
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The Singer, The Poet, The Translator, The Listener"
   },
   "5d21f84c327ff70d": {
    "at": "2026-11-25T17:16:07+00:00",
@@ -2780,6 +2824,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Cecilia Vicuña: Living Threads"
+  },
+  "5ed9ae18b50548f1": {
+   "at": "2026-12-16T02:20:47+00:00",
+   "labels": [
+    "Writing & communication"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Introduction to Self-Publishing"
   },
   "5f2d27e08f16c9f8": {
    "at": "2026-10-22T11:58:04+00:00",
@@ -3188,6 +3241,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Lynda Benglis"
+  },
+  "6db80f1053f72c6a": {
+   "at": "2026-12-16T02:21:09+00:00",
+   "labels": [
+    "Business & entrepreneurship"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Business Fundamentals: Marketing"
   },
   "6e4a41c2694bd1bb": {
    "at": "2026-09-28T13:56:33+00:00",
@@ -3722,6 +3784,16 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "An introduction to particle physics 2026 (short course)"
+  },
+  "822518700eed1580": {
+   "at": "2026-12-16T02:21:25+00:00",
+   "labels": [
+    "History & archaeology",
+    "Teaching & outreach"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Future of Archives: Whose Archive is it Anyway?"
   },
   "82dc3c0446818d11": {
    "at": "2026-11-06T14:17:05+00:00",
@@ -5462,6 +5534,15 @@
    "prompt_version": 6,
    "title": "Irish Writers' Weekend"
   },
+  "bbe87591fac4d0f1": {
+   "at": "2026-12-16T02:20:50+00:00",
+   "labels": [
+    "Business & entrepreneurship"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Business Fundamentals: Branding"
+  },
   "bc34f45b02fc76e0": {
    "at": "2026-09-22T09:53:56+00:00",
    "labels": [
@@ -5658,6 +5739,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Title to be confirmed - Giuseppe Savare (Bocconni)"
+  },
+  "c54e443ac80a39a4": {
+   "at": "2026-12-16T02:20:53+00:00",
+   "labels": [
+    "Environment & climate"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Rethinking sustainability: growth, nature, society and the choices ahead"
   },
   "c55a0f9f31871a83": {
    "at": "2026-09-22T09:54:02+00:00",
@@ -5954,6 +6044,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Upstart Festival at V&A Dundee"
+  },
+  "ce2a22a1a9214e51": {
+   "at": "2026-12-16T02:21:15+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Animal Tails: Monkeys and More"
   },
   "ce3777c1081a4cb8": {
    "at": "2026-10-22T11:57:07+00:00",
@@ -6360,6 +6459,16 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Doctoral Open Day: Contemporary and Digital Collections"
+  },
+  "daf04ca2c4905c48": {
+   "at": "2026-12-16T02:21:22+00:00",
+   "labels": [
+    "Design, making & architecture",
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Animal Tails: Taking Flight"
   },
   "dafa70a44514507e": {
    "at": "2026-12-02T02:26:53+00:00",
