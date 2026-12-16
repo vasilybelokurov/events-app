@@ -2591,6 +2591,13 @@
    "prompt_version": 6,
    "title": "Emmanuel Bach (violin) and Jennifer Stern (piano)"
   },
+  "58b5a99a9bea57fb": {
+   "at": "2026-12-16T17:14:20+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Family Under 5s Workshops: That's Not My… Winter Storytelling Event"
+  },
   "58f2fbb571a494de": {
    "at": "2026-09-22T09:52:02+00:00",
    "labels": [
@@ -2906,6 +2913,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Extinction and human behaviour: past, present and future"
+  },
+  "625e9654fe94993c": {
+   "at": "2026-12-16T17:14:18+00:00",
+   "labels": [
+    "Teaching & outreach"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Mapping the World: Places and People in the Classroom"
   },
   "626eb098b67797af": {
    "at": "2026-09-22T09:54:37+00:00",
@@ -4621,6 +4637,15 @@
    "prompt_version": 6,
    "title": "NINAGAWA Mika: Book signing and meet & greet"
   },
+  "a03c46cedfd35eeb": {
+   "at": "2026-12-16T17:14:26+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Queer Fantasy"
+  },
   "a0536826f306dee9": {
    "at": "2026-12-02T02:25:56+00:00",
    "labels": [
@@ -4937,6 +4962,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Chemistry of a candle"
+  },
+  "aa9bafe75cae351d": {
+   "at": "2026-12-16T17:14:21+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Animal Tails: Big and Small"
   },
   "aaf652e6b5c87b9a": {
    "at": "2026-09-22T09:54:18+00:00",
@@ -5377,6 +5411,15 @@
    "prompt_version": 6,
    "title": "WiFi Wars Christmas Bash 2026"
   },
+  "b5f78423982b0a3f": {
+   "at": "2026-12-16T17:14:23+00:00",
+   "labels": [
+    "Business & entrepreneurship"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Speed Mentoring: Revitalising your business in 2027"
+  },
   "b6bd313452f48bcd": {
    "at": "2026-09-22T09:53:23+00:00",
    "labels": [
@@ -5623,6 +5666,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Leonore Piano Trio"
+  },
+  "c03953056c650e03": {
+   "at": "2026-12-16T17:14:28+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Animal Tails: Taking Flight"
   },
   "c09647fbd9ffc173": {
    "at": "2026-10-22T08:29:50+00:00",
@@ -6878,6 +6930,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Young V&A Schools: Design Takeover – KS3 (Autumn 2026)"
+  },
+  "eaf1feddd0b52f59": {
+   "at": "2026-12-16T17:14:25+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Animal Tails: Monkeys and More"
   },
   "eb0ca1ce8e3d6bcc": {
    "at": "2026-12-15T01:38:36+00:00",
