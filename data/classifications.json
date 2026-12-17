@@ -1368,6 +1368,13 @@
    "prompt_version": 6,
    "title": "The Coming of Age"
   },
+  "2edbc0f882c9e1c2": {
+   "at": "2026-12-17T13:02:52+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "EVENT POSTPONED: AI and democracy"
+  },
   "2ede1bcc04b31935": {
    "at": "2026-10-22T11:58:53+00:00",
    "labels": [
