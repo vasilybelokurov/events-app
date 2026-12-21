@@ -3303,6 +3303,15 @@
    "prompt_version": 6,
    "title": "Business Fundamentals: Marketing"
   },
+  "6de7a3add4fd5fcc": {
+   "at": "2026-12-21T15:16:41+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Make and Meet - Create a Fashion Illustration with BENJOMO"
+  },
   "6e4a41c2694bd1bb": {
    "at": "2026-09-28T13:56:33+00:00",
    "labels": [
