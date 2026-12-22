@@ -688,6 +688,15 @@
    "prompt_version": 6,
    "title": "Agatha Christie: A World of Mystery Relaxed Hours"
   },
+  "13b091433bd9efa3": {
+   "at": "2026-12-22T14:00:21+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday: Relaxed Session"
+  },
   "142f9467e6f90a47": {
    "at": "2026-11-25T17:15:26+00:00",
    "labels": [
@@ -1274,6 +1283,15 @@
    "prompt_version": 6,
    "title": "Holiday workshops: Playing with proof (Year 10 -13)"
   },
+  "29d7f2bc2862d45c": {
+   "at": "2026-12-22T14:00:25+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday"
+  },
   "29de09483f0dd08c": {
    "at": "2026-10-22T08:31:57+00:00",
    "labels": [
@@ -1387,6 +1405,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "The Coming of Age"
+  },
+  "2df5182b4419a025": {
+   "at": "2026-12-22T14:00:37+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Curator's Tour: Christopher Wood: in love"
   },
   "2edbc0f882c9e1c2": {
    "at": "2026-12-17T13:02:52+00:00",
@@ -1550,6 +1577,15 @@
    "prompt_version": 6,
    "title": "Members Private View: Frida: The Making of an Icon"
   },
+  "33fd455f59d6a466": {
+   "at": "2026-12-22T14:00:50+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday: Relaxed Session"
+  },
   "340f916ae4bb9706": {
    "at": "2026-09-24T11:48:19+00:00",
    "labels": [
@@ -1643,6 +1679,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "The organization of goal-directed behaviour in the brain - Professor John Duncan FBA FRS is Programme leader at the MRC "
+  },
+  "35ea78f0a85a1d5f": {
+   "at": "2026-12-22T14:00:40+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday"
   },
   "362a8dcf136d17d4": {
    "at": "2026-09-22T09:53:42+00:00",
@@ -1759,6 +1804,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Introduction to registered designs"
+  },
+  "39060643708c6a27": {
+   "at": "2026-12-22T14:00:43+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "LATE at Kettle's Yard – Christopher Wood"
   },
   "392d5810995c65a4": {
    "at": "2026-10-22T08:30:56+00:00",
@@ -2383,6 +2437,15 @@
    "prompt_version": 6,
    "title": "Lost Women of Science Conversations: Hertha Ayrton - Electrical Engineer Extraordinaire"
   },
+  "517183504646894a": {
+   "at": "2026-12-22T14:00:24+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday: Relaxed Session"
+  },
   "51ebfd63ad2242e3": {
    "at": "2026-10-24T11:02:06+00:00",
    "labels": [
@@ -2609,6 +2672,15 @@
    "prompt_version": 6,
    "title": "Discourse: How to get a molecule to obey you"
   },
+  "584272e72d11f20e": {
+   "at": "2026-12-22T14:00:31+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday: Relaxed Session"
+  },
   "58506262ecb1d5db": {
    "at": "2026-11-24T17:44:35+00:00",
    "labels": [
@@ -2828,6 +2900,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Spotlight Talk: Kettle’s Yard Rugs"
+  },
+  "5dd0b2a32cd0a4c0": {
+   "at": "2026-12-22T14:00:22+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday"
   },
   "5df2d94567c6539a": {
    "at": "2026-10-22T11:59:04+00:00",
@@ -3081,6 +3162,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Irish Writers' Weekend: Crimes, Secrets and Lies"
+  },
+  "66e75b42c1e571a5": {
+   "at": "2026-12-22T14:00:49+00:00",
+   "labels": [
+    "Teaching & outreach"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Teacher's Evening"
   },
   "66f8891be24ff8fd": {
    "at": "2026-11-24T17:44:33+00:00",
@@ -3471,6 +3561,15 @@
    "prompt_version": 6,
    "title": "The story of birds: From the Jurassic to today"
   },
+  "74316e901dedc040": {
+   "at": "2026-12-22T14:00:30+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Christopher Wood: in love"
+  },
   "7439ffc9e68cccee": {
    "at": "2026-09-22T09:56:38+00:00",
    "labels": [],
@@ -3547,6 +3646,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "The Art of Deception"
+  },
+  "77adf837918a35cb": {
+   "at": "2026-12-22T14:00:39+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday: Relaxed Session"
   },
   "77adfd27c3b6d621": {
    "at": "2026-12-02T02:25:08+00:00",
@@ -3856,6 +3964,15 @@
    "prompt_version": 6,
    "title": "Future of Archives: Whose Archive is it Anyway?"
   },
+  "82887f77dd074ba4": {
+   "at": "2026-12-22T14:00:28+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Exhibition Opening: Christopher Wood: in love"
+  },
   "82dc3c0446818d11": {
    "at": "2026-11-06T14:17:05+00:00",
    "labels": [
@@ -4149,6 +4266,17 @@
    "prompt_version": 6,
    "title": "Holiday workshops: Kitchen Lab (Year 3 and 4)"
   },
+  "8dfbcfdeaff1a0c5": {
+   "at": "2026-12-22T14:00:36+00:00",
+   "labels": [
+    "Biology, ecology & vets",
+    "Chemistry & materials",
+    "Computing & AI"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Lunchtime Lecture: Christopher Wood and the Russian Ballet"
+  },
   "8dfecbd3b1d77697": {
    "at": "2026-10-23T11:43:28+00:00",
    "labels": [
@@ -4241,6 +4369,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "ShRiek: The spooky science of the paranormal"
+  },
+  "907cf2ddc1764a48": {
+   "at": "2026-12-22T14:00:52+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday"
   },
   "90dfb095124ffff1": {
    "at": "2026-12-02T02:24:58+00:00",
@@ -4728,6 +4865,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Royal Society Africa Prize Lecture delivered by Professor Clive Gray"
+  },
+  "a0b5f5954da91932": {
+   "at": "2026-12-22T14:00:42+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Early Years Studio"
   },
   "a0ecbaffa858d20a": {
    "at": "2026-09-22T09:55:17+00:00",
@@ -5449,6 +5595,15 @@
    "prompt_version": 6,
    "title": "Songs in Translation: Love, Longing and Lament across South Asia's Religious Borderlines"
   },
+  "b535ffdbb87dd5b8": {
+   "at": "2026-12-22T14:00:46+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday"
+  },
   "b5aa3c222d519afc": {
    "at": "2026-09-22T09:54:21+00:00",
    "labels": [
@@ -5987,6 +6142,24 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Reimagining Edward Elgar: Past, Present and Future"
+  },
+  "c824f2743584e94a": {
+   "at": "2026-12-22T14:00:45+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday: Relaxed Session"
+  },
+  "c84e7d8755364ee9": {
+   "at": "2026-12-22T14:00:33+00:00",
+   "labels": [
+    "Design, making & architecture"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Studio Sunday"
   },
   "c9498daa368cf1b3": {
    "at": "2026-09-22T09:51:44+00:00",
