@@ -283,6 +283,15 @@
    "prompt_version": 6,
    "title": "Coaching session 4: Financial planning"
   },
+  "06c1c66c9490f32d": {
+   "at": "2026-12-23T13:48:24+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Mona Hatoum: So much I want to say"
+  },
   "06d85dc032a27d78": {
    "at": "2026-09-22T09:52:37+00:00",
    "labels": [
@@ -1220,6 +1229,15 @@
    "prompt_version": 6,
    "title": "Bridget Yee (piano)"
   },
+  "25ca40f280577f9c": {
+   "at": "2026-12-23T13:48:22+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Lunchtime Lecture – Christopher Wood with Ben and Winifred Nicholson: an artistic friendship"
+  },
   "25d2770f559816c3": {
    "at": "2026-09-22T09:52:29+00:00",
    "labels": [],
@@ -1688,6 +1706,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Studio Sunday"
+  },
+  "362503df9fe93b8e": {
+   "at": "2026-12-23T13:48:10+00:00",
+   "labels": [
+    "Biology, ecology & vets"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Curator's Tour: Christopher Wood: in love"
   },
   "362a8dcf136d17d4": {
    "at": "2026-09-22T09:53:42+00:00",
@@ -2767,6 +2794,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "National Network: Start-up Day 2026"
+  },
+  "5a19fef5cba56f66": {
+   "at": "2026-12-23T13:48:26+00:00",
+   "labels": [
+    "Teaching & outreach"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Teacher's Evening"
   },
   "5a7033fa4a7fc62d": {
    "at": "2026-11-25T17:15:22+00:00",
@@ -3891,6 +3927,15 @@
    "prompt_version": 6,
    "title": "LSE Chill"
   },
+  "7f19faf219ae1dad": {
+   "at": "2026-12-23T13:48:19+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Curator's Tour: Christopher Wood: in love"
+  },
   "7fb4799be93a9c07": {
    "at": "2026-09-22T09:55:04+00:00",
    "labels": [
@@ -4157,6 +4202,15 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Woodworking Saturdays"
+  },
+  "8902333909788183": {
+   "at": "2026-12-23T13:48:16+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "The Ede Lecture: Avinash Chandra, Kettle's Yard, and Cosmopolitan Modernism"
   },
   "8964f515457cfaae": {
    "at": "2026-09-22T09:53:22+00:00",
@@ -4667,6 +4721,15 @@
    "prompt_version": 6,
    "title": "Upstart presents: Creative Frequencies (November 2026)"
   },
+  "9a9120400153abca": {
+   "at": "2026-12-23T13:48:13+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Lunchtime Lecture – Beach Life: Christopher Wood's Bathers, 1925 – 26"
+  },
   "9afe23637870460b": {
    "at": "2026-12-11T23:28:45+00:00",
    "labels": [
@@ -4921,6 +4984,13 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Cambridge Engineering outreach"
+  },
+  "a378d71acc5a007a": {
+   "at": "2026-12-23T13:48:07+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Exhibition Opening: Christopher Wood: in love"
   },
   "a3a484ca0e952806": {
    "at": "2026-09-22T09:52:12+00:00",
@@ -6235,6 +6305,15 @@
    "prompt_version": 6,
    "title": "Discussion: How to read a face"
   },
+  "cbda3f57259b552a": {
+   "at": "2026-12-23T13:48:30+00:00",
+   "labels": [
+    "Arts & performance"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Joan Miró: Theatre of Dreams"
+  },
   "cbf8c55b5dc40d93": {
    "at": "2026-09-22T09:53:48+00:00",
    "labels": [
@@ -6343,6 +6422,17 @@
    "model": "qwen3:4b",
    "prompt_version": 6,
    "title": "Family Workshop: Little Miss Marple"
+  },
+  "ce45e22e69ef7187": {
+   "at": "2026-12-23T13:48:05+00:00",
+   "labels": [
+    "Biology, ecology & vets",
+    "Chemistry & materials",
+    "Physics & space"
+   ],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Discovering, Describing, and Promoting Underrepresented Musicians in Special Collections"
   },
   "ce58f95d458c12dd": {
    "at": "2026-11-19T15:45:49+00:00",
