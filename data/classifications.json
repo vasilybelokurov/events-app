@@ -4614,6 +4614,13 @@
    "prompt_version": 6,
    "title": "Audio described Tour: Agatha Christie: A World of Mystery"
   },
+  "97bb8c2a01d86bf1": {
+   "at": "2026-12-25T13:46:33+00:00",
+   "labels": [],
+   "model": "qwen3:4b",
+   "prompt_version": 6,
+   "title": "Tasting the Collection"
+  },
   "97de11bb4c84bbda": {
    "at": "2026-09-22T09:55:48+00:00",
    "labels": [
